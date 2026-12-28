@@ -19,7 +19,17 @@
   .pin:focus-visible { outline: 3px solid #1a5fb4; outline-offset: 2px; border-radius: 6px; }
   .filters { position: absolute; left: 12px; bottom: calc(82px + env(safe-area-inset-bottom)); z-index: 1000; box-sizing: border-box; width: min(370px, calc(100% - 24px)); max-height: calc(100% - 100px); overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 10px; background: #fff; border-radius: 12px; box-shadow: 0 2px 14px rgb(0 0 0 / .4); }
   .filters[hidden] { display: none; }
-  #filterBtn { position: absolute; left: 12px; bottom: calc(24px + env(safe-area-inset-bottom)); z-index: 1000; display: flex; align-items: center; gap: 8px; min-width: 50px; height: 50px; padding: 0 13px; border: 0; border-radius: 25px; background: #fff; color: var(--ink); font: 600 15px system-ui, "Segoe UI", sans-serif; box-shadow: 0 1px 7px rgb(0 0 0 / .45); cursor: pointer; }
+  .tools-bar { position: absolute; left: 12px; bottom: calc(24px + env(safe-area-inset-bottom)); z-index: 1000; display: flex; gap: 8px; max-width: calc(100% - 78px); }
+  #filterBtn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #filterBtn svg { flex: none; }
+  #freeBtn { flex: none; display: flex; align-items: center; gap: 8px; height: 50px; padding: 0 14px; border: 0; border-radius: 25px; background: #fff; color: var(--ink); font: 600 15px system-ui, "Segoe UI", sans-serif; box-shadow: 0 2px 10px rgb(0 0 0 / .3); cursor: pointer; }
+  #freeBtn i { position: relative; width: 38px; height: 22px; border-radius: 11px; background: #747b76; transition: background .15s; }
+  #freeBtn i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: transform .15s; }
+  #freeBtn[aria-checked="true"] i { background: #1d7a35; }
+  #freeBtn[aria-checked="true"] i::after { transform: translateX(16px); }
+  #freeBtn:focus-visible { outline: 3px solid var(--route); outline-offset: 2px; }
+  .filters button:disabled { opacity: .45; cursor: default; }
+  #filterBtn { display: flex; align-items: center; gap: 8px; min-width: 50px; height: 50px; padding: 0 13px; border: 0; border-radius: 25px; background: #fff; color: var(--ink); font: 600 15px system-ui, "Segoe UI", sans-serif; box-shadow: 0 1px 7px rgb(0 0 0 / .45); cursor: pointer; }
   #filterBtn svg { width: 24px; height: 24px; }
   #filterBtn.on { background: var(--ink); color: #fff; }
   #filterBtn:focus-visible { outline: 3px solid var(--route); outline-offset: 2px; }
@@ -51,6 +61,11 @@
   .trap { color: var(--trap); }
   .meta { color: var(--muted); font-size: 13px; }
   .trip { background: #fff3cd; padding: 7px 10px; border-radius: 6px; }
+  p.nye { background: #e9e4fb; padding: 7px 10px; border-radius: 6px; }
+  .when { display: inline-block; margin-left: 6px; padding: 1px 9px; border-radius: 10px; font-size: 12px; font-weight: 600; background: #e4efe6; color: #1d5a2a; }
+  .when.season { background: #fff3cd; color: #6b4e00; }
+  .when.once { background: #4b2a9b; color: #fff; }
+  .badge.once { background: #4b2a9b; color: #fff; }
   .links { display: flex; gap: 8px; }
   .leaflet-container .links a { flex: 1; text-align: center; padding: 10px 6px; border-radius: 6px; border: 1px solid #b9c0bb; color: var(--ink); text-decoration: none; font-weight: 600; }
   .leaflet-container .links a:hover { background: #eef1ef; }
@@ -64,6 +79,8 @@
   .locate[aria-pressed="true"] { background: var(--route); color: #fff; }
   .locate:focus-visible, .home-pin:focus-visible { outline: 3px solid var(--route); outline-offset: 2px; }
   .me { background: #1a73e8; border: 3px solid #fff; border-radius: 50%; box-shadow: 0 0 6px rgb(0 0 0 / .5); }
+  .filters button b { font-weight: inherit; }
+  #empty { position: absolute; left: 50%; top: 16px; transform: translateX(-50%); z-index: 1000; width: max-content; max-width: calc(100% - 32px); box-sizing: border-box; margin: 0; padding: 10px 14px; border-radius: 8px; background: var(--ink); color: #fff; font-size: 14px; }
   #note { position: absolute; left: 12px; right: 66px; bottom: calc(82px + env(safe-area-inset-bottom)); z-index: 1000; max-width: 380px; padding: 10px 14px; border-radius: 8px; background: var(--ink); color: #fff; font-size: 14px; }
   #note[hidden] { display: none; }
   .badge { position: absolute; top: -7px; right: -9px; min-width: 18px; height: 18px; border-radius: 10px; border: 2px solid #fff; background: var(--love); color: #fff; font: 700 11px/18px system-ui, sans-serif; text-align: center; }
@@ -93,9 +110,13 @@
 <main>
   <div id="map"></div>
   <div class="filters" id="filters" role="group" aria-label="Show on the map" hidden></div>
+  <div class="tools-bar">
   <button id="filterBtn" type="button" aria-expanded="false" aria-controls="filters">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" aria-hidden="true"><path d="M3.500 4.500h17l-6.700 8v7l-3.600-2.200v-4.800z"/></svg><span></span></button>
+  <button id="freeBtn" type="button" role="switch" aria-checked="false">Free only<i aria-hidden="true"></i></button>
+  </div>
   <p id="note" role="status" hidden></p>
+  <p id="empty" role="status" hidden>Nothing matches. Tap the filter button and choose All.</p>
   <aside id="plan" aria-label="Day plan" hidden></aside>
 </main>
 
@@ -116,6 +137,10 @@ if (!window.L) {
       icon: '<path d="M3 2v3.200a2 2 0 0 0 4 0V2M5 2v12M11.500 14V2C9.600 3 9 5.500 9 8.500h2.500"/>' },
     beer:  { label: "Pubs & bars", color: "#f5c211", ink: "#3a2a00", categories: ["Beer", "Bar"],
       icon: '<path d="M3 5.500h7V14H3zM10 7.500h2.800V12H10M5.400 8v3.500M7.700 8v3.500M3 5.500C1.800 3.500 4 2 5.200 3 6 1.500 8.400 1.700 8.700 3c1.800-.4 2.300 1.500 1.300 2.500"/>' },
+    night: { label: "Nightlife", color: "#15183d", ink: "#ffd54a", categories: ["Night bar", "Live music", "Club"],
+      icon: '<path d="M6 12V3.500l7-1.500v8.500M6 6l7-1.500"/><circle cx="4.300" cy="12" r="1.800"/><circle cx="11.300" cy="10.500" r="1.800"/>' },
+    game:  { label: "Arcades", color: "#4dd0e1", ink: "#06343a", categories: ["Arcade"],
+      icon: '<path d="M4.500 4.500h7a3 3 0 0 1 3 3.300l-.4 3.200c-.2 1.900-2 2-2.900.6L10 10H6l-1.200 1.600c-.9 1.400-2.700 1.300-2.900-.6l-.4-3.200a3 3 0 0 1 3-3.300zM5 6.200v2.400M3.800 7.400h2.400M10.800 7.400v.1"/>' },
     cafe:  { label: "Cafés & sweets", color: "#7b4a2b", ink: "#fff", categories: ["Café", "Bakery", "Dessert"],
       icon: '<path d="M2.500 6.500h8.500v3.500a3.500 3.500 0 0 1-3.500 3.500H6A3.500 3.500 0 0 1 2.500 10zM11 7.500h1a1.700 1.700 0 0 1 0 3.400h-1.200M5.300 2v2M8.200 2v2"/>' },
     view:  { label: "Viewpoints", color: "#1565c0", ink: "#fff", categories: ["View"],
@@ -126,7 +151,7 @@ if (!window.L) {
       icon: '<path d="M8 1.500 11.800 6.500H10l3 4.500H3l3-4.500H4.200zM8 11v3.500"/>' },
     shop:  { label: "Shops", color: "#c2307a", ink: "#fff", categories: ["Shop"],
       icon: '<path d="M3 5.500h10l-.7 8.500H3.700zM5.500 7.500v-3a2.500 2.500 0 0 1 5 0v3"/>' },
-    art:   { label: "Galleries", color: "#4a4fc4", ink: "#fff", categories: ["Gallery"],
+    art:   { label: "Museums & galleries", color: "#4a4fc4", ink: "#fff", categories: ["Gallery", "Museum"],
       icon: '<path d="M2 3h12v10.500H2zM2.500 12l3.500-4 2.500 2.800 2-2 3 3.200"/><circle cx="10.800" cy="6" r=".9"/>' },
     trip:  { label: "Day trips", color: "#455a64", ink: "#fff", categories: ["Day trip"],
       icon: '<path d="M3.500 2h9v9.500h-9zM3.500 7h9M5.800 9.300v.1M10.200 9.300v.1M5 11.500 3.500 14M11 11.500l1.500 2.500"/>' },
@@ -193,7 +218,7 @@ if (!window.L) {
       if (length(path) < length(best)) best = path;
     }
     // The same walk works in both directions: pick the one that ends nearer to the pubs.
-    const pubs = best.map((p, i) => kindOf(p) === "beer" ? i - (best.length - 1) / 2 : 0).reduce((a, b) => a + b, 0);
+    const pubs = best.map((p, i) => ["beer", "night"].includes(kindOf(p)) ? i - (best.length - 1) / 2 : 0).reduce((a, b) => a + b, 0);
     return pubs < 0 ? [...best].reverse() : best;
   };
   // Cut one long walk into days. Long gaps are good places to cut; very uneven days cost extra (in metres).
@@ -261,20 +286,26 @@ if (!window.L) {
     update();
   };
 
+  // How long a place is there for: one night, part of the year, or (the default) all year.
+  const when = p => p.only ? `<span class="when once">${esc(p.only)}</span>`
+    : p.season ? `<span class="when season">${esc(p.season)}</span>` : '<span class="when">All year</span>';
+
   const card = p => {
-    const v = VIDEOS[p.video];
+    const v = VIDEOS[p.video]; // none for places you picked yourselves: those have a website instead
     const time = `${Math.floor(p.t / 60)}:${String(p.t % 60).padStart(2, "0")}`;
-    return `${slides(p)}<div class="verdict ${p.type}">${LABEL[p.type]}</div>
+    return `${slides(p)}<div class="verdict ${p.type}">${v ? LABEL[p.type] : p.unique ? "Unique" : "My pick"}${when(p)}</div>
       <h2>${esc(p.name)}</h2>
       <div class="meta">${esc(p.category)}${p.price ? ` · <strong>${PRICE[p.price]}</strong>${p.guess ? " (our estimate)" : ""}` : ""} · ${esc(p.area)}${p.approx ? " · approximate spot" : ""}</div>
       <p>${esc(p.why)}</p>
+      ${p.cost ? `<p class="cost"><strong>Cost:</strong> ${esc(p.cost)}</p>` : ""}
       ${p.trip ? `<p class="trip"><strong>For your trip:</strong> ${esc(p.trip)}</p>` : ""}
+      ${p.nye ? `<p class="nye"><strong>New Year's Eve:</strong> ${esc(p.nye)}</p>` : ""}
       <div class="links">
-        <a href="https://www.youtube.com/watch?v=${v.id}&t=${p.t}s" target="_blank" rel="noopener">Watch at ${time}</a>
+        ${v ? `<a href="https://www.youtube.com/watch?v=${v.id}&t=${p.t}s" target="_blank" rel="noopener">Watch at ${time}</a>` : `<a href="${esc(p.site)}" target="_blank" rel="noopener">More info</a>`}
         ${p.type === "good" ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}" target="_blank" rel="noopener">Directions</a>` : ""}
       </div>
       ${p.type === "good" ? `<p><button class="fav" aria-pressed="${dayOf(p.name) >= 0}">${favLabel(p.name)}</button></p>` : ""}
-      <p class="meta">Source: Honest Guide, “${esc(v.title)}”, ${v.date}</p>`;
+      <p class="meta">${v ? `Source: Honest Guide, “${esc(v.title)}”, ${v.date}` : "My own pick, not from Honest Guide. Checked 28 December 2026."}</p>`;
   };
 
   const START = [50.0868, 14.4125], START_ZOOM = 15;
@@ -372,7 +403,11 @@ if (!window.L) {
   // What is on the map: a day of the plan (route), or else whatever the filters allow.
   // No kind chosen means every kind. Several kinds can be on at once, also together with favourites.
   const chosen = new Set();
-  let onlyFavs = false, route = null;
+  // Free = something to see or do whose cost line starts with "Free". Food, shops with no cost line and traps don't count.
+  const isFree = p => p.type === "good" && /^Free\b/.test(p.cost || "");
+  const empty = document.getElementById("empty");
+  const freeBtn = document.getElementById("freeBtn");
+  let onlyFavs = false, onlyNye = false, onlyFree = false, route = null;
   const bar = document.getElementById("filters"), panel = document.getElementById("plan");
   const filterBtn = document.getElementById("filterBtn");
   const openList = open => { bar.hidden = !open; filterBtn.setAttribute("aria-expanded", open); };
@@ -386,20 +421,29 @@ if (!window.L) {
     for (const m of markers) {
       const fav = dayOf(m.p.name) >= 0;
       const badge = stops?.includes(m.p.name) ? `<span class="badge stop">${stops.indexOf(m.p.name) + 1}</span>`
-        : fav ? '<span class="badge">♥</span>' : "";
+        : fav ? '<span class="badge">♥</span>' : m.p.only ? '<span class="badge once">31</span>' : "";
       if (badge !== m.badge) { m.badge = badge; m.marker.setIcon(iconFor(m.kind, badge)); }
-      const show = stops ? stops.includes(m.p.name) : (!chosen.size || chosen.has(m.kind)) && (!onlyFavs || fav);
+      const show = stops ? stops.includes(m.p.name) : (!chosen.size || chosen.has(m.kind)) && (!onlyFavs || fav) && (!onlyNye || !!m.p.nye) && (!onlyFree || isFree(m.p));
       m.shown = show;
       // A favourite you just removed stays until its card is closed, so a mis-tap can be undone.
       if (show) m.marker.addTo(map);
-      else if (!m.marker.isPopupOpen() || route !== null || (chosen.size && !chosen.has(m.kind))) m.marker.remove();
+      else if (!m.marker.isPopupOpen() || route !== null || (chosen.size && !chosen.has(m.kind)) || (onlyNye && !m.p.nye) || (onlyFree && !isFree(m.p))) m.marker.remove();
     }
     line.setLatLngs(stops ? stops.map(n => [byName.get(n).lat, byName.get(n).lng]) : []);
-    const pressed = { all: route === null && !chosen.size && !onlyFavs, favs: route === null && onlyFavs, plan: route !== null };
+    const pressed = { all: route === null && !chosen.size && !onlyFavs && !onlyNye && !onlyFree, favs: route === null && onlyFavs, nye: route === null && onlyNye, plan: route !== null };
     for (const b of bar.children) b.setAttribute("aria-pressed", b.dataset.kind ? route === null && chosen.has(b.dataset.kind) : pressed[b.className]);
+    // The numbers in the list follow the switch, so nobody picks a filter with nothing free in it.
+    freeBtn.setAttribute("aria-checked", onlyFree && route === null);
+    for (const b of bar.querySelectorAll("[data-kind], .nye")) {
+      const n = markers.filter(m => (b.dataset.kind ? m.kind === b.dataset.kind : m.p.nye) && (!onlyFree || isFree(m.p))).length;
+      b.querySelector("b").textContent = `(${n})`;
+      b.disabled = !n && b.getAttribute("aria-pressed") !== "true";
+    }
+    const none = route === null && !markers.some(m => m.shown);
+    empty.hidden = !none;
     bar.querySelector(".favs").textContent = `♥ Favourites (${favourites().length})`;
     // The button says what is chosen, so a filtered map is never mistaken for the whole one.
-    const names = [...(onlyFavs ? ["Favourites"] : []), ...[...chosen].map(k => KINDS[k].label)];
+    const names = [...(onlyFavs ? ["Favourites"] : []), ...(onlyNye ? ["New Year's Eve"] : []), ...[...chosen].map(k => KINDS[k].label)];
     const now = route !== null ? `Day ${route + 1}` : names.length > 1 ? `${names.length} filters` : names[0] || "";
     filterBtn.querySelector("span").textContent = now;
     filterBtn.classList.toggle("on", !!now);
@@ -460,6 +504,7 @@ if (!window.L) {
             ${i ? `<div class="leg">${legs[i - 1] > FAR ? `↓ about ${km(legs[i - 1])}, take public transport` : `↓ ${minutes(legs[i - 1])} min walk`}</div>` : ""}
             <button class="name" data-do="open" data-name="${esc(p.name)}"><span class="num">${i + 1}</span>${esc(p.name)}</button>
             ${p.trip ? `<p class="trip">${esc(p.trip)}</p>` : ""}
+            ${p.nye ? `<p class="trip">New Year's Eve: ${esc(p.nye)}</p>` : ""}
             <div class="tools" data-name="${esc(p.name)}">
               <select aria-label="Day for ${esc(p.name)}">${plan.days.map((_, x) => `<option value="${x}" ${x === d ? "selected" : ""}>Day ${x + 1}</option>`).join("")}</select>
               <button data-do="up" aria-label="Move ${esc(p.name)} earlier" ${i ? "" : "disabled"}>↑</button>
@@ -518,9 +563,8 @@ if (!window.L) {
     target?.focus();
   };
 
-  const count = k => markers.filter(m => m.kind === k).length;
-  bar.innerHTML = `<button class="all">All (${markers.length})</button><button class="favs"></button><button class="plan">Day plan</button>` + Object.keys(KINDS).map(k =>
-    `<button data-kind="${k}">${pinSvg(k)}${KINDS[k].label} (${count(k)})</button>`).join("");
+  bar.innerHTML = `<button class="all">All (${markers.length})</button><button class="favs"></button><button class="plan">Day plan</button><button class="nye">🎆 <span>New Year's Eve <b></b></span></button>` + Object.keys(KINDS).map(k =>
+    `<button data-kind="${k}">${pinSvg(k)}<span>${KINDS[k].label} <b></b></span></button>`).join("");
   bar.addEventListener("click", e => {
     const b = e.target.closest("button");
     if (!b) return;
@@ -533,11 +577,20 @@ if (!window.L) {
     const kind = b.dataset.kind;
     openPanel(false);
     route = null;
-    if (b.className === "all") { chosen.clear(); onlyFavs = false; map.setView(START, START_ZOOM); }
+    if (b.className === "all") { chosen.clear(); onlyFavs = onlyNye = onlyFree = false; map.setView(START, START_ZOOM); }
     else if (b.className === "favs") onlyFavs = !onlyFavs;
+    else if (b.className === "nye") onlyNye = !onlyNye;
     else if (!chosen.delete(kind)) chosen.add(kind);
     refresh();
-    if (chosen.size || onlyFavs) reveal();
+    if (chosen.size || onlyFavs || onlyNye || onlyFree) reveal();
+  });
+  freeBtn.addEventListener("click", () => {
+    onlyFree = !onlyFree;
+    openPanel(false);
+    route = null;
+    refresh();
+    // Stay where the user is looking; go back to the centre only if nothing free is in sight.
+    if (onlyFree && !markers.some(m => m.shown && map.getBounds().contains(m.marker.getLatLng()))) map.setView(START, START_ZOOM);
   });
   map.invalidateSize();
   refresh();

@@ -223,18 +223,23 @@ const PHOTOS = {
  ],
  "Kafe & hrnky": [
   {
+   "src": "https://pub-5fb0b768c80c4d628946428041353d6e.r2.dev/hero_slavo_bar.webp",
+   "alt": "Kafe & hrnky",
+   "page": "https://kafeahrnky.cz/",
+   "by": "kafeahrnky.cz"
+  },
+  {
+   "src": "https://pub-5fb0b768c80c4d628946428041353d6e.r2.dev/hp_s3_prg.webp",
+   "alt": "Kafe & hrnky",
+   "page": "https://kafeahrnky.cz/",
+   "by": "kafeahrnky.cz"
+  },
+  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Praha%2C_Kafe_a_hrnky%2C_dvorek_%281%29.jpg/500px-Praha%2C_Kafe_a_hrnky%2C_dvorek_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "alt": "Kafe & hrnky",
    "by": "Palickap",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Kafe_a_hrnky,_dvorek_(1).jpg"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Praha%2C_Kafe_a_hrnky%2C_dvorek_%282%29.jpg/500px-Praha%2C_Kafe_a_hrnky%2C_dvorek_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Kafe & hrnky",
-   "by": "Palickap",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Praha,_Kafe_a_hrnky,_dvorek_(2).jpg"
   }
  ],
  "Vojanovy sady": [
@@ -285,27 +290,42 @@ const PHOTOS = {
  ],
  "Café Šternberk": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Praha%2C_%C5%A0ternbersk%C3%BD_pal%C3%A1c%2C_n%C3%A1dvo%C5%99%C3%AD.jpg/500px-Praha%2C_%C5%A0ternbersk%C3%BD_pal%C3%A1c%2C_n%C3%A1dvo%C5%99%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Courtyard of Šternberk Palace, home of the café",
-   "by": "Richard Mortel",
-   "license": "CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Praha,_%C5%A0ternbersk%C3%BD_pal%C3%A1c,_n%C3%A1dvo%C5%99%C3%AD.jpg"
+   "src": "https://cdn.kudyznudy.cz/files/c7/c767b858-26d9-4398-9d01-ef216784ce61.webp?v=20261228142324",
+   "alt": "Café Šternberk",
+   "page": "https://www.kudyznudy.cz/aktivity/cafe-sternberk-mezi-radky",
+   "by": "kudyznudy.cz"
+  },
+  {
+   "src": "https://pct-wp-prod.storage.googleapis.com/2024/07/11191737/cafe-sternberk-1-1-1024x683.jpg",
+   "alt": "Café Šternberk",
+   "page": "https://prague.eu/en/objevujte/cafe-sternberk-mezi-radky/",
+   "by": "prague.eu"
+  },
+  {
+   "src": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:375/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/13092019/st2.jpg",
+   "alt": "Café Šternberk",
+   "page": "https://prague.eu/en/objevujte/cafe-sternberk-mezi-radky/",
+   "by": "prague.eu"
   }
  ],
  "Kuchyň": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Salmovsk%C3%BD_Pal%C3%A1c%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848790744311%29.jpg/500px-Salmovsk%C3%BD_Pal%C3%A1c%2C_Hrad%C4%8Dany%2C_Praha%2C_Hlavn%C3%AD_M%C4%9Bsto_Praha%2C_%C4%8Cesk%C3%A1_Republika_%2848790744311%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Salm Palace, home of Kuchyň",
-   "by": "Warren LeMay",
-   "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Salmovsk%C3%BD_Pal%C3%A1c,_Hrad%C4%8Dany,_Praha,_Hlavn%C3%AD_M%C4%9Bsto_Praha,_%C4%8Cesk%C3%A1_Republika_(48790744311).jpg"
+   "src": "https://kuchyn.ambi.cz/cf-image?url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fambiente%2Fambiente-prod%2F96e13078-f736-4e16-b84e-80a29e2b8dba.jpeg&width=640&quality=75&format=auto",
+   "alt": "Kuchyň",
+   "page": "https://kuchyn.ambi.cz/",
+   "by": "kuchyn.ambi.cz"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Salmovsk%C3%BD_pal%C3%A1c_zdola.jpg/500px-Salmovsk%C3%BD_pal%C3%A1c_zdola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Salm Palace, home of Kuchyň",
-   "by": "VitVit",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Salmovsk%C3%BD_pal%C3%A1c_zdola.jpg"
+   "src": "https://kuchyn.ambi.cz/cf-image?url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fambiente%2Fambiente-prod%2F8e205345-eafe-43ef-876f-2cb1f8f02517.jpeg&width=640&quality=75&format=auto",
+   "alt": "Kuchyň",
+   "page": "https://kuchyn.ambi.cz/",
+   "by": "kuchyn.ambi.cz"
+  },
+  {
+   "src": "https://kuchyn.ambi.cz/cf-image?url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fambiente%2Fambiente-prod%2F20654b8c-ebca-4fca-9f12-b6948842c27a.jpeg&width=640&quality=75&format=auto",
+   "alt": "Kuchyň",
+   "page": "https://kuchyn.ambi.cz/",
+   "by": "kuchyn.ambi.cz"
   }
  ],
  "Vítkov Monument and viewpoint": [
@@ -379,18 +399,17 @@ const PHOTOS = {
  ],
  "Dejvická Nádražka": [
   {
+   "src": "https://theeuropeanbarguide.com/wp-content/uploads/2024/04/IMG_20240328_231012-768x1024.jpg",
+   "alt": "Dejvická Nádražka",
+   "page": "https://theeuropeanbarguide.com/dejvicka-nadrazka-prague/",
+   "by": "theeuropeanbarguide.com"
+  },
+  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Praha-Dejvice_stani%C4%8Dn%C3%AD_budova_%28z%C3%A1%C5%99%C3%AD_2024%29.jpg/500px-Praha-Dejvice_stani%C4%8Dn%C3%AD_budova_%28z%C3%A1%C5%99%C3%AD_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "alt": "Praha-Dejvice station, next to the pub",
    "by": "Vojtasekd",
    "license": "CC BY 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Praha-Dejvice_stani%C4%8Dn%C3%AD_budova_(z%C3%A1%C5%99%C3%AD_2024).jpg"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Praha-Dejvice%2C_pohled_ze_Svatov%C3%ADtsk%C3%A9ho_mostu.jpg/500px-Praha-Dejvice%2C_pohled_ze_Svatov%C3%ADtsk%C3%A9ho_mostu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Praha-Dejvice station, next to the pub",
-   "by": "Bilykralik16",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Praha-Dejvice,_pohled_ze_Svatov%C3%ADtsk%C3%A9ho_mostu.jpg"
   }
  ],
  "Vyšehrad": [
@@ -684,16 +703,16 @@ const PHOTOS = {
    "by": "420restaurant.cz"
   },
   {
-   "src": "https://www.420restaurant.cz/img/cover/desktop/2.jpg?v=1788430028",
+   "src": "https://pct-wp-prod.storage.googleapis.com/2024/10/16095430/chefs.jpg",
    "alt": "420 Restaurant",
-   "page": "https://www.420restaurant.cz/en/",
-   "by": "420restaurant.cz"
+   "page": "https://prague.eu/en/objevujte/420/",
+   "by": "prague.eu"
   },
   {
-   "src": "https://www.420restaurant.cz/img/rest/desktop/2.jpg?v=1777552847",
+   "src": "https://pct-wp-prod.storage.googleapis.com/2024/10/16093843/obchod1-1-1024x683.jpg",
    "alt": "420 Restaurant",
-   "page": "https://www.420restaurant.cz/en/",
-   "by": "420restaurant.cz"
+   "page": "https://prague.eu/en/objevujte/420/",
+   "by": "prague.eu"
   }
  ],
  "Las Adelitas": [
@@ -713,16 +732,16 @@ const PHOTOS = {
  ],
  "Střídačka": [
   {
-   "src": "https://www.stridacka.cz/img/galerie/6.jpg",
+   "src": "https://www.stridacka.cz/img/galerie/IMG_3374.jpg",
    "alt": "Střídačka",
-   "page": "https://www.stridacka.cz",
+   "page": "https://www.stridacka.cz/",
    "by": "stridacka.cz"
   },
   {
-   "src": "https://www.stridacka.cz/img/galerie/3.jpg",
+   "src": "https://cdn.kudyznudy.cz/files/c4/c4a5f67f-0515-4de3-8a11-1b1774c44792.webp?v=20261002071924",
    "alt": "Střídačka",
-   "page": "https://www.stridacka.cz",
-   "by": "stridacka.cz"
+   "page": "https://www.kudyznudy.cz/aktivity/restaurace-stridacka-na-starem-meste",
+   "by": "kudyznudy.cz"
   },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Praha%2C_T%C3%BDnsk%C3%A1_uli%C4%8Dka_01.JPG/500px-Praha%2C_T%C3%BDnsk%C3%A1_uli%C4%8Dka_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -734,78 +753,83 @@ const PHOTOS = {
  ],
  "Zvon, House at the Stone Bell": [
   {
+   "src": "https://cdn.kudyznudy.cz/files/21/2190d035-4e97-4a7d-bae7-5a02ffdd80a9.webp?v=20261009125113",
+   "alt": "Zvon, House at the Stone Bell",
+   "page": "https://www.kudyznudy.cz/aktivity/kavarna-u-zvonu-na-staromestskem-namesti-v-praze",
+   "by": "kudyznudy.cz"
+  },
+  {
+   "src": "https://cdn.kudyznudy.cz/files/4b/4bc1d8a2-031d-4895-852a-32674cf6d54a.webp?v=20261009125113",
+   "alt": "Zvon, House at the Stone Bell",
+   "page": "https://www.kudyznudy.cz/aktivity/kavarna-u-zvonu-na-staromestskem-namesti-v-praze",
+   "by": "kudyznudy.cz"
+  },
+  {
    "src": "https://live.staticflickr.com/7165/6661598957_acc5e5996a_b.jpg",
    "alt": "Zvon, House at the Stone Bell",
    "page": "https://www.flickr.com/photos/7776449@N06/6661598957",
-   "by": "elPadawan",
-   "license": "CC BY-SA 2.0"
-  },
-  {
-   "src": "https://live.staticflickr.com/7026/6661605695_f986bdd4a4_b.jpg",
-   "alt": "Zvon, House at the Stone Bell",
-   "page": "https://www.flickr.com/photos/7776449@N06/6661605695",
-   "by": "elPadawan",
-   "license": "CC BY-SA 2.0"
-  },
-  {
-   "src": "https://live.staticflickr.com/7038/6929430941_215f695fbd_b.jpg",
-   "alt": "Zvon, House at the Stone Bell",
-   "page": "https://www.flickr.com/photos/7776449@N06/6929430941",
    "by": "elPadawan",
    "license": "CC BY-SA 2.0"
   }
  ],
  "Hany Bany": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Star%C3%A9_M%C4%9Bsto%2C_Veleslav%C3%ADnova%2C_od_Valentinsk%C3%A9.jpg/500px-Star%C3%A9_M%C4%9Bsto%2C_Veleslav%C3%ADnova%2C_od_Valentinsk%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "The street and neighbouring houses",
-   "page": "https://commons.wikimedia.org/wiki/File:Star%C3%A9_M%C4%9Bsto,_Veleslav%C3%ADnova,_od_Valentinsk%C3%A9.jpg",
-   "by": "ŠJů (cs:ŠJů)",
-   "license": "CC BY-SA 3.0"
+   "src": "https://tripaligner.com/cdn/photos/1d/39/b9/1d39b94e-1e77-4d27-9f39-09dbd39be8eb.webp",
+   "alt": "Hany Bany",
+   "page": "https://tripaligner.com/countries/czechia-21/destinations/praha-1466/places/hany-bany-1114748",
+   "by": "tripaligner.com"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Kaprova_49_%28Prag%29.jpg/500px-Kaprova_49_%28Prag%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "The street and neighbouring houses",
-   "page": "https://commons.wikimedia.org/wiki/File:Kaprova_49_(Prag).jpg",
-   "by": "Ricardalovesmonuments",
-   "license": "CC BY-SA 4.0"
+   "src": "https://tripaligner.com/cdn/photos/04/9a/54/049a5414-af96-4b14-b064-e086b47a536c.webp",
+   "alt": "Hany Bany",
+   "page": "https://tripaligner.com/countries/czechia-21/destinations/praha-1466/places/hany-bany-1114748",
+   "by": "tripaligner.com"
+  },
+  {
+   "src": "https://media.spinach.guide/v1/p/e713239b8069e36e/2675137421/800.jpg",
+   "alt": "Hany Bany",
+   "page": "https://spinach.guide/venues/hany-bany-992/",
+   "by": "spinach.guide"
   }
  ],
  "Krčma, Kostečná": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Star%C3%A9_M%C4%9Bsto%2C_Koste%C4%8Dn%C3%A1%2C_od_Pa%C5%99%C3%AD%C5%BEsk%C3%A9_k_Du%C5%A1n%C3%AD.jpg/500px-Star%C3%A9_M%C4%9Bsto%2C_Koste%C4%8Dn%C3%A1%2C_od_Pa%C5%99%C3%AD%C5%BEsk%C3%A9_k_Du%C5%A1n%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Kostečná street outside",
-   "page": "https://commons.wikimedia.org/wiki/File:Star%C3%A9_M%C4%9Bsto,_Koste%C4%8Dn%C3%A1,_od_Pa%C5%99%C3%AD%C5%BEsk%C3%A9_k_Du%C5%A1n%C3%AD.jpg",
-   "by": "ŠJů (cs:ŠJů)",
-   "license": "CC BY-SA 3.0"
+   "src": "https://d48-a.sdn.cz/d_48/c_img_oW_A/nO1SBfAluiCodW3vvCXp5aG/1e8f.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Krčma, Kostečná",
+   "page": "https://www.firmy.cz/detail/13811330-krcma-praha-stare-mesto.html",
+   "by": "firmy.cz"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kostecna_3_%28Prag%29.jpg/500px-Kostecna_3_%28Prag%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Kostečná street outside",
-   "page": "https://commons.wikimedia.org/wiki/File:Kostecna_3_(Prag).jpg",
-   "by": "Ricardalovesmonuments",
-   "license": "CC BY-SA 4.0"
+   "src": "https://d48-a.sdn.cz/d_48/c_img_oW_A/nO1SBfAluiD9J7z4zCXp5Xu/ae06.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Krčma, Kostečná",
+   "page": "https://www.firmy.cz/detail/13811330-krcma-praha-stare-mesto.html",
+   "by": "firmy.cz"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_oV_A/nPt0vAiT3tB7uGZUyCBAbCH/0944.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Krčma, Kostečná",
+   "page": "https://www.firmy.cz/detail/13811330-krcma-praha-stare-mesto.html",
+   "by": "firmy.cz"
   }
  ],
  "Crème de la Crème": [
   {
-   "src": "https://www.cremedelacreme.cz/res/crc-1874723075/events/images/1090x1090crop/731745-m2-943891021-18503248609110786-7938815970696676465-n.jpg",
+   "src": "https://www.cremedelacreme.cz/res/crc-288860805/pages/images/1982x1200crop/9336-0b-husova-desktop.jpg",
    "alt": "Crème de la Crème",
-   "page": "https://www.cremedelacreme.cz/cs/",
+   "page": "https://www.cremedelacreme.cz/cs/zmrzlinarny/husova",
    "by": "cremedelacreme.cz"
   },
   {
-   "src": "https://www.cremedelacreme.cz/res/crc-487214882/pages/images/1982x1200crop/24500-j1-bitmap.jpg",
+   "src": "https://www.cremedelacreme.cz/res/crc-3559684156/pages/images/1982x1200crop.entropy/9336-sm-ji-7900-sm-vt-top-banner-tablet.jpg",
    "alt": "Crème de la Crème",
-   "page": "https://www.cremedelacreme.cz/cs/",
+   "page": "https://www.cremedelacreme.cz/cs/zmrzlinarny/husova",
    "by": "cremedelacreme.cz"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Husova%2C_od_%C5%98et%C4%9Bzov%C3%A9_ke_Karlov%C4%9B.jpg/500px-Husova%2C_od_%C5%98et%C4%9Bzov%C3%A9_ke_Karlov%C4%9B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Husova street outside",
-   "page": "https://commons.wikimedia.org/wiki/File:Husova,_od_%C5%98et%C4%9Bzov%C3%A9_ke_Karlov%C4%9B.jpg",
-   "by": "ŠJů (cs:ŠJů)",
-   "license": "CC BY-SA 3.0"
+   "src": "https://www.cremedelacreme.cz/res/crc-281891225/pages/images/929x615crop/9349-b3-90-gf-mg-6726.jpg",
+   "alt": "Crème de la Crème",
+   "page": "https://www.cremedelacreme.cz/cs/zmrzlinarny/husova",
+   "by": "cremedelacreme.cz"
   }
  ],
  "Kafe DAMU": [
@@ -830,9 +854,15 @@ const PHOTOS = {
  ],
  "Pork's": [
   {
-   "src": "https://www.porks.cz/images/web/a-koleno-c3db9f-1918.webp",
+   "src": "https://www.porks.cz/images/web/a-mostecka-hero-1918.webp",
    "alt": "Pork's",
-   "page": "https://www.porks.cz/",
+   "page": "https://www.porks.cz/cs/mostecka",
+   "by": "porks.cz"
+  },
+  {
+   "src": "https://www.porks.cz/images/web/a-mostecka-interier2-z.webp",
+   "alt": "Pork's",
+   "page": "https://www.porks.cz/cs/mostecka",
    "by": "porks.cz"
   },
   {
@@ -845,12 +875,6 @@ const PHOTOS = {
  ],
  "Roesel": [
   {
-   "src": "https://www.praha1.cz/app/uploads/2020/11/6-3-1024x694.jpg",
-   "alt": "Roesel",
-   "page": "https://www.praha1.cz/roesel-beer-food/",
-   "by": "praha1.cz"
-  },
-  {
    "src": "https://www.praha1.cz/app/uploads/2020/11/7-4-1024x691.jpg",
    "alt": "Roesel",
    "page": "https://www.praha1.cz/roesel-beer-food/",
@@ -861,15 +885,15 @@ const PHOTOS = {
    "alt": "Roesel",
    "page": "https://www.praha1.cz/roesel-beer-food/",
    "by": "praha1.cz"
+  },
+  {
+   "src": "https://www.praha1.cz/app/uploads/2020/11/6-3-1024x694.jpg",
+   "alt": "Roesel",
+   "page": "https://www.praha1.cz/roesel-beer-food/",
+   "by": "praha1.cz"
   }
  ],
  "Blue Light": [
-  {
-   "src": "https://bluelightbar.cz/wp-content/uploads/2016/04/01-HEINEKEN_08-2012_-_0015-640x640.jpg",
-   "alt": "Blue Light",
-   "page": "https://bluelightbar.cz/",
-   "by": "bluelightbar.cz"
-  },
   {
    "src": "https://bluelightbar.cz/wp-content/uploads/2016/04/02-HEINEKEN_08-2012_-_0027-640x640.jpg",
    "alt": "Blue Light",
@@ -881,21 +905,26 @@ const PHOTOS = {
    "alt": "Blue Light",
    "page": "https://bluelightbar.cz/",
    "by": "bluelightbar.cz"
+  },
+  {
+   "src": "https://bluelightbar.cz/wp-content/uploads/2016/04/01-HEINEKEN_08-2012_-_0015-640x640.jpg",
+   "alt": "Blue Light",
+   "page": "https://bluelightbar.cz/",
+   "by": "bluelightbar.cz"
   }
  ],
  "U Kocoura": [
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_G_C/Ix4B84N.jpeg?fl=res,800,,3|webp,70",
+   "alt": "U Kocoura",
+   "page": "https://www.firmy.cz/detail/13044962-u-kocoura-praha-mala-strana.html",
+   "by": "firmy.cz"
+  },
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_%C4%8Dern%C3%A9ho_orla%2C_U_kocoura_%28Mal%C3%A1_Strana%29%2C_Praha_1%2C_Nerudova_2%2C_Mal%C3%A1_Strana.JPG/500px-M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_%C4%8Dern%C3%A9ho_orla%2C_U_kocoura_%28Mal%C3%A1_Strana%29%2C_Praha_1%2C_Nerudova_2%2C_Mal%C3%A1_Strana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "alt": "U Kocoura",
    "page": "https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_%C4%8Dern%C3%A9ho_orla,_U_kocoura_(Mal%C3%A1_Strana),_Praha_1,_Nerudova_2,_Mal%C3%A1_Strana.JPG",
    "by": "Michal Kmínek",
-   "license": "CC BY-SA 3.0"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Nerudova%2C_od_Z%C3%A1meck%C3%A9.jpg/500px-Nerudova%2C_od_Z%C3%A1meck%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Nerudova street outside",
-   "page": "https://commons.wikimedia.org/wiki/File:Nerudova,_od_Z%C3%A1meck%C3%A9.jpg",
-   "by": "cs:ŠJů",
    "license": "CC BY-SA 3.0"
   }
  ],
@@ -909,39 +938,42 @@ const PHOTOS = {
  ],
  "Lžička café": [
   {
-   "src": "https://www.praha1.cz/app/uploads/2023/10/kafe.jpg",
+   "src": "https://d48-a.sdn.cz/d_48/c_img_oY_A/nsLxLojIreywUWC9xpLN/787e.jpeg?fl=res,800,,3|webp,70",
    "alt": "Lžička café",
-   "page": "https://www.praha1.cz/lzicka-cafe-se-zabydlelo-na-male-strane/",
-   "by": "praha1.cz"
+   "page": "https://www.firmy.cz/detail/13727058-lzicka-cafe-praha-mala-strana.html",
+   "by": "firmy.cz"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_og_A/nDJ4VEZEqCs9CyCeTFKUHZr/1b14.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Lžička café",
+   "page": "https://www.firmy.cz/detail/13727058-lzicka-cafe-praha-mala-strana.html",
+   "by": "firmy.cz"
   },
   {
    "src": "https://www.praha1.cz/app/uploads/2023/10/lzicka-cafe-768x1024.jpg",
    "alt": "Lžička café",
    "page": "https://www.praha1.cz/lzicka-cafe-se-zabydlelo-na-male-strane/",
    "by": "praha1.cz"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Tr%C5%BEi%C5%A1t%C4%9B%2C_ke_Karmelitsk%C3%A9.jpg/500px-Tr%C5%BEi%C5%A1t%C4%9B%2C_ke_Karmelitsk%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Tržiště street outside",
-   "page": "https://commons.wikimedia.org/wiki/File:Tr%C5%BEi%C5%A1t%C4%9B,_ke_Karmelitsk%C3%A9.jpg",
-   "by": "ŠJů (cs:ŠJů)",
-   "license": "CC BY-SA 3.0"
   }
  ],
  "Café de Taxis": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2018-08-17_CZ_Praha_01%2C_Letensk%C3%A1_%2850232530821%29.jpg/500px-2018-08-17_CZ_Praha_01%2C_Letensk%C3%A1_%2850232530821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Letenská street outside",
-   "page": "https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Letensk%C3%A1_(50232530821).jpg",
-   "by": "Paul Korecky",
-   "license": "CC BY-SA 2.0"
+   "src": "https://tripaligner.com/cdn/photos/26/19/67/26196736-76fa-42c1-8c02-c76807712870.webp",
+   "alt": "Café de Taxis",
+   "page": "https://tripaligner.com/countries/czechia-21/destinations/praha-1466/places/cafe-des-taxis-9826648",
+   "by": "tripaligner.com"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/2018-08-17_CZ_Praha_01%2C_Letensk%C3%A1_%2850232751182%29.jpg/500px-2018-08-17_CZ_Praha_01%2C_Letensk%C3%A1_%2850232751182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Letenská street outside",
-   "page": "https://commons.wikimedia.org/wiki/File:2018-08-17_CZ_Praha_01,_Letensk%C3%A1_(50232751182).jpg",
-   "by": "Paul Korecky",
-   "license": "CC BY-SA 2.0"
+   "src": "https://tripaligner.com/cdn/photos/59/7b/ff/597bff94-2280-41b8-8059-9ccdddbc041b.webp",
+   "alt": "Café de Taxis",
+   "page": "https://tripaligner.com/countries/czechia-21/destinations/praha-1466/places/cafe-des-taxis-9826648",
+   "by": "tripaligner.com"
+  },
+  {
+   "src": "https://tripaligner.com/cdn/photos/40/59/cd/4059cdcf-a86e-4234-8ac3-1b6d62c6ade9.webp",
+   "alt": "Café de Taxis",
+   "page": "https://tripaligner.com/countries/czechia-21/destinations/praha-1466/places/cafe-des-taxis-9826648",
+   "by": "tripaligner.com"
   }
  ],
  "Krištof Kintera's miniature buildings": [
@@ -1044,21 +1076,31 @@ const PHOTOS = {
  ],
  "U Vystřelenýho oka": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/U_vyst%C5%99elen%C3%BDho_oka%2C_reli%C3%A9f_husity_na_kole_a_tanku.jpg/500px-U_vyst%C5%99elen%C3%BDho_oka%2C_reli%C3%A9f_husity_na_kole_a_tanku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "src": "https://pct-wp-prod.storage.googleapis.com/2024/02/11122931/Vystrelene-oko_31-1024x683.jpg",
    "alt": "U Vystřelenýho oka",
-   "page": "https://commons.wikimedia.org/wiki/File:U_vyst%C5%99elen%C3%BDho_oka,_reli%C3%A9f_husity_na_kole_a_tanku.jpg",
-   "by": "ŠJů (cs:ŠJů)",
-   "license": "CC BY-SA 3.0"
+   "page": "https://prague.eu/en/objevujte/u-vystrelenyho-oka/",
+   "by": "prague.eu"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/U_vyst%C5%99elen%C3%BDho_oka%2C_z_cyklostezky.jpg/500px-U_vyst%C5%99elen%C3%BDho_oka%2C_z_cyklostezky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "src": "https://pct-wp-prod.storage.googleapis.com/2025/02/26134311/491629134_1246378027494115_3212836258840814929_n.jpg",
    "alt": "U Vystřelenýho oka",
-   "page": "https://commons.wikimedia.org/wiki/File:U_vyst%C5%99elen%C3%BDho_oka,_z_cyklostezky.jpg",
-   "by": "ŠJů (cs:ŠJů)",
-   "license": "CC BY-SA 3.0"
+   "page": "https://prague.eu/en/objevujte/u-vystrelenyho-oka/",
+   "by": "prague.eu"
+  },
+  {
+   "src": "https://cdn.kudyznudy.cz/files/83/83aa2f56-ad35-4416-9b68-79d782412ba3.webp?v=20261011062056",
+   "alt": "U Vystřelenýho oka",
+   "page": "https://www.kudyznudy.cz/aktivity/hospoda-u-vystrelenyho-oka-na-zizkova",
+   "by": "kudyznudy.cz"
   }
  ],
  "Automat Matuška, Dejvice": [
+  {
+   "src": "https://cdn.kudyznudy.cz/files/a0/a0506f1d-b987-4110-b7e0-d18f4839469d.webp?v=20261011153141",
+   "alt": "Automat Matuška, Dejvice",
+   "page": "https://www.kudyznudy.cz/aktivity/automat-matuska-v-dejvicich",
+   "by": "kudyznudy.cz"
+  },
   {
    "src": "https://cdn.kudyznudy.cz/files/83/833cafac-8c34-4369-ac8f-9ed562fde0d6.jpg?v=20261011153141",
    "alt": "Automat Matuška, Dejvice",
@@ -1067,12 +1109,6 @@ const PHOTOS = {
   },
   {
    "src": "https://cdn.kudyznudy.cz/files/11/118222a5-6b65-4230-aad2-b468cdfc20b5.webp?v=20261011153141",
-   "alt": "Automat Matuška, Dejvice",
-   "page": "https://www.kudyznudy.cz/aktivity/automat-matuska-v-dejvicich",
-   "by": "kudyznudy.cz"
-  },
-  {
-   "src": "https://cdn.kudyznudy.cz/files/a0/a0506f1d-b987-4110-b7e0-d18f4839469d.webp?v=20261011153141",
    "alt": "Automat Matuška, Dejvice",
    "page": "https://www.kudyznudy.cz/aktivity/automat-matuska-v-dejvicich",
    "by": "kudyznudy.cz"
@@ -1136,43 +1172,46 @@ const PHOTOS = {
  ],
  "Krčma, Kaprova": [
   {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_p8_A/nPVpfd5QLLDhCZlEL3F02PZq/1f2d.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Krčma, Kaprova",
+   "page": "https://www.firmy.cz/detail/13878475-krcma-kaprova-praha-stare-mesto.html",
+   "by": "firmy.cz"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_oc_A/nO0bgvR9rXuvoHCxbEMe9UG/e325.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Krčma, Kaprova",
+   "page": "https://www.firmy.cz/detail/13878475-krcma-kaprova-praha-stare-mesto.html",
+   "by": "firmy.cz"
+  },
+  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Praha%2C_Kaprova_03.jpg/500px-Praha%2C_Kaprova_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "alt": "Kaprova street outside",
    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Kaprova_03.jpg",
    "by": "Daniel Baránek",
    "license": "CC BY-SA 3.0"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Star%C3%A9_M%C4%9Bsto%2C_Kaprova_6.jpg/500px-Star%C3%A9_M%C4%9Bsto%2C_Kaprova_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Kaprova street outside",
-   "page": "https://commons.wikimedia.org/wiki/File:Star%C3%A9_M%C4%9Bsto,_Kaprova_6.jpg",
-   "by": "ŠJů (cs:ŠJů)",
-   "license": "CC BY-SA 3.0"
   }
  ],
  "Bistro Quido": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Star%C3%A9_M%C4%9Bsto%2C_Valentinsk%C3%A1_5_a_7.jpg/500px-Star%C3%A9_M%C4%9Bsto%2C_Valentinsk%C3%A1_5_a_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Valentinská street outside",
-   "page": "https://commons.wikimedia.org/wiki/File:Star%C3%A9_M%C4%9Bsto,_Valentinsk%C3%A1_5_a_7.jpg",
-   "by": "ŠJů (cs:ŠJů)",
-   "license": "CC BY-SA 3.0"
+   "src": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/nsLxLojIDtIIlHdrDNDnY8/5b83.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Bistro Quido",
+   "page": "https://www.firmy.cz/detail/12706153-kavarna-a-bistro-quido-praha-stare-mesto.html",
+   "by": "firmy.cz"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Star%C3%A9_M%C4%9Bsto%2C_Valentinsk%C3%A1_3%2C_U_T%C5%99%C3%AD_Turk%C5%AF.jpg/500px-Star%C3%A9_M%C4%9Bsto%2C_Valentinsk%C3%A1_3%2C_U_T%C5%99%C3%AD_Turk%C5%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Valentinská street outside",
-   "page": "https://commons.wikimedia.org/wiki/File:Star%C3%A9_M%C4%9Bsto,_Valentinsk%C3%A1_3,_U_T%C5%99%C3%AD_Turk%C5%AF.jpg",
-   "by": "ŠJů (cs:ŠJů)",
-   "license": "CC BY-SA 3.0"
+   "src": "https://d48-a.sdn.cz/d_48/c_img_oa_A/kBkJRwehYVnG3F21DaKEHc/69de.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Bistro Quido",
+   "page": "https://www.firmy.cz/detail/12706153-kavarna-a-bistro-quido-praha-stare-mesto.html",
+   "by": "firmy.cz"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_G_C/dsgTJk.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Bistro Quido",
+   "page": "https://www.firmy.cz/detail/12706153-kavarna-a-bistro-quido-praha-stare-mesto.html",
+   "by": "firmy.cz"
   }
  ],
  "Vikárka Cafeteria": [
-  {
-   "src": "https://vikarkarestaurant.cz/__l5e/assets-v1/a098d897-f71e-4be5-9567-0ff3a912ee07/vikarka-63.webp",
-   "alt": "Vikárka Cafeteria",
-   "page": "https://vikarkarestaurant.cz",
-   "by": "vikarkarestaurant.cz"
-  },
   {
    "src": "https://vikarkarestaurant.cz/__l5e/assets-v1/6fa17a19-adc0-43a6-bc8c-f6abf371f49a/interior-2.jpg",
    "alt": "Vikárka Cafeteria",
@@ -1181,6 +1220,12 @@ const PHOTOS = {
   },
   {
    "src": "https://vikarkarestaurant.cz/__l5e/assets-v1/c1a1d537-f6d3-484a-84f1-a507cfb1d8b6/vikarka-43.webp",
+   "alt": "Vikárka Cafeteria",
+   "page": "https://vikarkarestaurant.cz",
+   "by": "vikarkarestaurant.cz"
+  },
+  {
+   "src": "https://vikarkarestaurant.cz/__l5e/assets-v1/a098d897-f71e-4be5-9567-0ff3a912ee07/vikarka-63.webp",
    "alt": "Vikárka Cafeteria",
    "page": "https://vikarkarestaurant.cz",
    "by": "vikarkarestaurant.cz"
@@ -1258,13 +1303,6 @@ const PHOTOS = {
  ],
  "Fairmont Golden Prague": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Hotel_Fairmont.jpg/500px-Hotel_Fairmont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Fairmont Golden Prague",
-   "page": "https://commons.wikimedia.org/wiki/File:Hotel_Fairmont.jpg",
-   "by": "ГП",
-   "license": "CC BY-SA 4.0"
-  },
-  {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Fairmont_Golden_Prague_2025_01.jpg/500px-Fairmont_Golden_Prague_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "alt": "Fairmont Golden Prague",
    "page": "https://commons.wikimedia.org/wiki/File:Fairmont_Golden_Prague_2025_01.jpg",
@@ -1276,6 +1314,13 @@ const PHOTOS = {
    "alt": "Fairmont Golden Prague",
    "page": "https://commons.wikimedia.org/wiki/File:Fairmont_Golden_Prague_2025_09.jpg",
    "by": "Helena Melezínková",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Hotel_Fairmont.jpg/500px-Hotel_Fairmont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Fairmont Golden Prague",
+   "page": "https://commons.wikimedia.org/wiki/File:Hotel_Fairmont.jpg",
+   "by": "ГП",
    "license": "CC BY-SA 4.0"
   }
  ],
@@ -1349,25 +1394,22 @@ const PHOTOS = {
  ],
  "Ovocný Světozor": [
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Tesla_Radio_vitrage_20250426_113022.jpg/500px-Tesla_Radio_vitrage_20250426_113022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "The Světozor passage",
-   "page": "https://commons.wikimedia.org/wiki/File:Tesla_Radio_vitrage_20250426_113022.jpg",
-   "by": "VANOCE2022",
-   "license": "CC0"
+   "src": "https://www.ovocnysvetozor.cz/images/galerie-detail-pobocky/vodickova/Vodickova2.jpg",
+   "alt": "Ovocný Světozor",
+   "page": "https://www.ovocnysvetozor.cz/",
+   "by": "ovocnysvetozor.cz"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tesla_Radio_vitrage_20250426_112118.jpg/500px-Tesla_Radio_vitrage_20250426_112118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "The Světozor passage",
-   "page": "https://commons.wikimedia.org/wiki/File:Tesla_Radio_vitrage_20250426_112118.jpg",
-   "by": "VANOCE2022",
-   "license": "CC0"
+   "src": "https://www.ovocnysvetozor.cz/images/galerie-detail-pobocky/vodickova/Vodickova1.jpg",
+   "alt": "Ovocný Světozor",
+   "page": "https://www.ovocnysvetozor.cz/",
+   "by": "ovocnysvetozor.cz"
   },
   {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Pas%C3%A1%C5%BE_Sv%C4%9Btozor.jpg/500px-Pas%C3%A1%C5%BE_Sv%C4%9Btozor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "The Světozor passage in the evening",
-   "page": "https://commons.wikimedia.org/wiki/File:Pas%C3%A1%C5%BE_Sv%C4%9Btozor.jpg",
-   "by": "ŠJů (cs:ŠJů)",
-   "license": "CC BY-SA 3.0"
+   "src": "https://www.ovocnysvetozor.cz/images/galerie-detail-pobocky/vodickova/Vodickova5.jpg",
+   "alt": "Ovocný Světozor",
+   "page": "https://www.ovocnysvetozor.cz/",
+   "by": "ovocnysvetozor.cz"
   }
  ],
  "Old bridge inside Můstek metro": [
@@ -1475,6 +1517,12 @@ const PHOTOS = {
  ],
  "The Fish House (Scout Institute)": [
   {
+   "src": "https://snappycdn.net/cms/98AWpdPSgyLcYO8Z1aRszZ5vf2zEJAFUANF2eRT-vV8/fit/800/99999/no/0/aHR0cHM6Ly9zMy5ldS1jZW50cmFsLTEuYW1hem9uYXdzLmNvbS9hcGkuY29udGVtYmVyLm1hbmdvd2ViLmN6L3NrYXV0c2t5aW5zdGl0dXQvMGNmMTdmNDktN2NhOS00YmRkLTgwYjAtOWFjMjljZjYwZGVlLmpwZWc.jpg",
+   "alt": "The Fish House (Scout Institute)",
+   "page": "https://www.skautskyinstitut.cz/skautsky-institut-v-rybarne",
+   "by": "skautskyinstitut.cz"
+  },
+  {
    "src": "https://snappycdn.net/cms/rctXsz4HVkwWVncvgkUXqnUlMk61m-KxztR1PubCte8/fit/800/99999/no/0/aHR0cHM6Ly9zMy5ldS1jZW50cmFsLTEuYW1hem9uYXdzLmNvbS9hcGkuY29udGVtYmVyLm1hbmdvd2ViLmN6L3NrYXV0c2t5aW5zdGl0dXQvMDU5MDY4YTctOWNjMy00M2VhLTk5MTQtZTdhMzBhZjM5NzBiLmpwZWc.jpg",
    "alt": "The Fish House (Scout Institute)",
    "page": "https://www.skautskyinstitut.cz/skautsky-institut-v-rybarne",
@@ -1482,12 +1530,6 @@ const PHOTOS = {
   },
   {
    "src": "https://snappycdn.net/cms/qV6ljgcQ0UWSlyObf6LF4X-_qtBVyg3W4KzHq54CQZ0/fit/800/99999/no/0/aHR0cHM6Ly9zMy5ldS1jZW50cmFsLTEuYW1hem9uYXdzLmNvbS9hcGkuY29udGVtYmVyLm1hbmdvd2ViLmN6L3NrYXV0c2t5aW5zdGl0dXQvYWY1OGRiZTQtZjJkMS00MzhkLWE1YTctZDZhMjI2MjUzMDgwLmpwZWc.jpg",
-   "alt": "The Fish House (Scout Institute)",
-   "page": "https://www.skautskyinstitut.cz/skautsky-institut-v-rybarne",
-   "by": "skautskyinstitut.cz"
-  },
-  {
-   "src": "https://snappycdn.net/cms/98AWpdPSgyLcYO8Z1aRszZ5vf2zEJAFUANF2eRT-vV8/fit/800/99999/no/0/aHR0cHM6Ly9zMy5ldS1jZW50cmFsLTEuYW1hem9uYXdzLmNvbS9hcGkuY29udGVtYmVyLm1hbmdvd2ViLmN6L3NrYXV0c2t5aW5zdGl0dXQvMGNmMTdmNDktN2NhOS00YmRkLTgwYjAtOWFjMjljZjYwZGVlLmpwZWc.jpg",
    "alt": "The Fish House (Scout Institute)",
    "page": "https://www.skautskyinstitut.cz/skautsky-institut-v-rybarne",
    "by": "skautskyinstitut.cz"
@@ -1589,22 +1631,22 @@ const PHOTOS = {
  ],
  "Pivní Přístav": [
   {
-   "src": "https://www.pivnipristav.cz/wp-content/gallery/galerie/IMG_2211.jpg",
+   "src": "https://d48-a.sdn.cz/d_48/c_img_E_D/NeZQSU.jpeg?fl=res,800,,3|webp,70",
    "alt": "Pivní Přístav",
-   "page": "https://www.pivnipristav.cz/",
-   "by": "pivnipristav.cz"
+   "page": "https://www.firmy.cz/detail/13987545-pivni-pristav-praha-nove-mesto.html",
+   "by": "firmy.cz"
   },
   {
-   "src": "https://www.pivnipristav.cz/wp-content/gallery/galerie/IMG_2207.jpg",
+   "src": "https://d48-a.sdn.cz/d_48/c_img_qG_A/kb4JgeTdkDyuEmB4y0IM8lOp/49df.jpeg?fl=res,800,,3|webp,70",
    "alt": "Pivní Přístav",
-   "page": "https://www.pivnipristav.cz/",
-   "by": "pivnipristav.cz"
+   "page": "https://www.firmy.cz/detail/13987545-pivni-pristav-praha-nove-mesto.html",
+   "by": "firmy.cz"
   },
   {
-   "src": "https://www.pivnipristav.cz/wp-content/uploads/2019/03/pivo.jpg",
+   "src": "https://d48-a.sdn.cz/d_48/c_img_of_A/kOzkBkwYBTDPt7SjIFCCRH3/1fcd.jpeg?fl=res,800,,3|webp,70",
    "alt": "Pivní Přístav",
-   "page": "https://www.pivnipristav.cz/",
-   "by": "pivnipristav.cz"
+   "page": "https://www.firmy.cz/detail/13987545-pivni-pristav-praha-nove-mesto.html",
+   "by": "firmy.cz"
   }
  ],
  "Railway bridge walkway": [
@@ -1618,9 +1660,926 @@ const PHOTOS = {
  ],
  "Smalterie enamel workshop": [
   {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_gX_E/BiPJI.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Smalterie enamel workshop",
+   "page": "https://www.firmy.cz/detail/13217210-smalterie-praha-mala-strana.html",
+   "by": "firmy.cz"
+  },
+  {
    "src": "https://cdn.praguecitytourism.city/2024/03/13075533/smaltum5.jpg",
    "alt": "Painted enamel mugs",
    "page": "https://prague.eu/en/objevujte/smaltum/",
+   "by": "prague.eu"
+  }
+ ],
+ "Kafka's head": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/David-%C4%8Cern%C3%BD%2C-Kafka.jpg/500px-David-%C4%8Cern%C3%BD%2C-Kafka.jpg?utm_source=cs.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Kafka's head",
+   "page": "https://commons.wikimedia.org/wiki/File:David-%C4%8Cern%C3%BD,-Kafka.jpg",
+   "by": "Jindřich Nosek (NoJin)",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/David-%C4%8Cern%C3%BD%2C-Franz-Kafka%2C-opposite_orientation-2014%29.jpg/500px-David-%C4%8Cern%C3%BD%2C-Franz-Kafka%2C-opposite_orientation-2014%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Kafka's head",
+   "page": "https://commons.wikimedia.org/wiki/File:David-%C4%8Cern%C3%BD,-Franz-Kafka,-opposite_orientation-2014).jpg",
+   "by": "Jindřich Nosek (NoJin)",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Prague%2C_Czech_Republic%2C_April_2016_-_350.jpg/500px-Prague%2C_Czech_Republic%2C_April_2016_-_350.jpg?utm_source=cs.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Kafka's head",
+   "page": "https://commons.wikimedia.org/wiki/File:Prague,_Czech_Republic,_April_2016_-_350.jpg",
+   "by": "Another Believer",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "Dancing House": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/CZ_Praha_Dancing_House.JPG/500px-CZ_Praha_Dancing_House.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Dancing House",
+   "page": "https://commons.wikimedia.org/wiki/File:CZ_Praha_Dancing_House.JPG",
+   "by": ":ru:User:(WT-ru) Digr",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%22Dancing_House%22_in_Prague_2.JPG/500px-%22Dancing_House%22_in_Prague_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Dancing House",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Dancing_House%22_in_Prague_2.JPG",
+   "by": "Interfase",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/CZ-prag-tanzendes-haus-nacht.jpg/500px-CZ-prag-tanzendes-haus-nacht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Dancing House",
+   "page": "https://commons.wikimedia.org/wiki/File:CZ-prag-tanzendes-haus-nacht.jpg",
+   "by": "Balou46",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "Lennon Wall": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Lennonova_ze%C4%8F_10-2022_%283%29.jpg/500px-Lennonova_ze%C4%8F_10-2022_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Lennon Wall",
+   "page": "https://commons.wikimedia.org/wiki/File:Lennonova_ze%C4%8F_10-2022_(3).jpg",
+   "by": "Marie Čcheidzeová",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Lennonova_ze%C4%8F_jako_venkovn%C3%AD_galerie.jpg/500px-Lennonova_ze%C4%8F_jako_venkovn%C3%AD_galerie.jpg?utm_source=cs.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Lennon Wall",
+   "page": "https://commons.wikimedia.org/wiki/File:Lennonova_ze%C4%8F_jako_venkovn%C3%AD_galerie.jpg",
+   "by": "Lennonova zeď",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Lennonova_ze%C4%8F_10-2022_%288%29.jpg/500px-Lennonova_ze%C4%8F_10-2022_%288%29.jpg?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Lennon Wall",
+   "page": "https://commons.wikimedia.org/wiki/File:Lennonova_ze%C4%8F_10-2022_(8).jpg",
+   "by": "Marie Čcheidzeová",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "Žižkov TV Tower": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/CZ-Prag-zizkov-tv-turm.jpg/500px-CZ-Prag-zizkov-tv-turm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Žižkov TV Tower",
+   "page": "https://commons.wikimedia.org/wiki/File:CZ-Prag-zizkov-tv-turm.jpg",
+   "by": "Balou46",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Miminka_Davida_%C4%8Cern%C3%A9ho.jpg/500px-Miminka_Davida_%C4%8Cern%C3%A9ho.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Žižkov TV Tower",
+   "page": "https://commons.wikimedia.org/wiki/File:Miminka_Davida_%C4%8Cern%C3%A9ho.jpg",
+   "by": "User:Prazak, cs:User:Zp",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "src": "https://towerpark.cz/wp-content/uploads/2021/11/vez-tower-observator.jpg",
+   "alt": "Žižkov TV Tower",
+   "page": "https://towerpark.cz/",
+   "by": "towerpark.cz"
+  }
+ ],
+ "Hanging man statue": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Cern%C3%BD_hanging_statue.JPG/500px-Cern%C3%BD_hanging_statue.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Hanging man statue",
+   "page": "https://commons.wikimedia.org/wiki/File:Cern%C3%BD_hanging_statue.JPG",
+   "by": "No machine-readable author provided. Polypara",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "Peeing statues": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Praha%2C_Hergetova_cihelna%2C_%C4%8D%C5%AFraj%C3%ADc%C3%AD_font%C3%A1na_%283%29.jpg/500px-Praha%2C_Hergetova_cihelna%2C_%C4%8D%C5%AFraj%C3%ADc%C3%AD_font%C3%A1na_%283%29.jpg?utm_source=cs.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Peeing statues",
+   "page": "https://commons.wikimedia.org/wiki/File:Praha,_Hergetova_cihelna,_%C4%8D%C5%AFraj%C3%ADc%C3%AD_font%C3%A1na_(3).jpg",
+   "by": "Jan Polák",
+   "license": "CC BY-SA 3.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Cern%C3%BDPeeingStatues.jpg/500px-Cern%C3%BDPeeingStatues.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Peeing statues",
+   "page": "https://commons.wikimedia.org/wiki/File:Cern%C3%BDPeeingStatues.jpg",
+   "by": "UkillaJJ",
+   "license": "Public domain"
+  }
+ ],
+ "Letná Metronome": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Metronom_Letna_stalin.jpg/500px-Metronom_Letna_stalin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Letná Metronome",
+   "page": "https://commons.wikimedia.org/wiki/File:Metronom_Letna_stalin.jpg",
+   "by": "Alisvolk",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Prague_Metronome_-_panoramio.jpg/500px-Prague_Metronome_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Letná Metronome",
+   "page": "https://commons.wikimedia.org/wiki/File:Prague_Metronome_-_panoramio.jpg",
+   "by": "Mister No",
+   "license": "CC BY 3.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Prague_metronome_%2835927870681%29.jpg/500px-Prague_metronome_%2835927870681%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Letná Metronome",
+   "page": "https://commons.wikimedia.org/wiki/File:Prague_metronome_(35927870681).jpg",
+   "by": "Dmitry Djouce from London",
+   "license": "CC BY 2.0"
+  }
+ ],
+ "Mercuria Pankrác": [
+  {
+   "src": "https://mercurialaser.cz/wp-content/uploads/2024/06/mercuria-laser-game-arkady-88.jpg",
+   "alt": "Mercuria Pankrác",
+   "page": "https://mercurialaser.cz/en/pankrac/",
+   "by": "mercurialaser.cz"
+  },
+  {
+   "src": "https://mercurialaser.cz/wp-content/uploads/2025/10/a7408325-768x512.jpg",
+   "alt": "Mercuria Pankrác",
+   "page": "https://mercurialaser.cz/en/pankrac/",
+   "by": "mercurialaser.cz"
+  },
+  {
+   "src": "https://mercurialaser.cz/wp-content/uploads/2024/08/mercuria-laser-game-test3-komprimace-1024x682.jpeg",
+   "alt": "Mercuria Pankrác",
+   "page": "https://mercurialaser.cz/en/pankrac/",
+   "by": "mercurialaser.cz"
+  }
+ ],
+ "Cyber Arcade": [
+  {
+   "src": "https://cyberarcade.cz/img/underground-city_cyber_arcade.webp",
+   "alt": "Cyber Arcade",
+   "page": "https://cyberarcade.cz/en/",
+   "by": "cyberarcade.cz"
+  },
+  {
+   "src": "https://cyberarcade.cz/img/time-crisis-hrac_cyber_arcade.webp",
+   "alt": "Cyber Arcade",
+   "page": "https://cyberarcade.cz/en/",
+   "by": "cyberarcade.cz"
+  },
+  {
+   "src": "https://cyberarcade.cz/img/pinball-hraci_cyber_arcade.webp",
+   "alt": "Cyber Arcade",
+   "page": "https://cyberarcade.cz/en/",
+   "by": "cyberarcade.cz"
+  }
+ ],
+ "Výtopna Railway Restaurant": [
+  {
+   "src": "https://www.vytopna.cz/files/2023/06/th_vytopna-c-jirihlousekphoto-2905_880_660_fill.jpg",
+   "alt": "Výtopna Railway Restaurant",
+   "page": "https://www.vytopna.cz/cs/pobocky/praha-vaclavak/o-pobocce",
+   "by": "vytopna.cz"
+  },
+  {
+   "src": "https://www.vytopna.cz/files/2023/06/th_vytopna-c-jirihlousekphoto-3004_880_660_fill.jpg",
+   "alt": "Výtopna Railway Restaurant",
+   "page": "https://www.vytopna.cz/cs/pobocky/praha-vaclavak/o-pobocce",
+   "by": "vytopna.cz"
+  },
+  {
+   "src": "https://www.vytopna.cz/files/2024/11/th_jrk3346_880_440_fill.jpg",
+   "alt": "Výtopna Railway Restaurant",
+   "page": "https://www.vytopna.cz/cs/pobocky/praha-vaclavak/o-pobocce",
+   "by": "vytopna.cz"
+  }
+ ],
+ "Vzorkovna (Dog Bar)": [
+  {
+   "src": "https://static.tildacdn.net/tild3962-3662-4265-a138-633163336434/PXL_20220807_2134459.jpg",
+   "alt": "Vzorkovna (Dog Bar)",
+   "page": "https://vzorkovna.biz",
+   "by": "vzorkovna.biz"
+  },
+  {
+   "src": "https://static.tildacdn.net/tild3639-3263-4562-a636-636164323131/PXL_20220806_2000413.jpg",
+   "alt": "Vzorkovna (Dog Bar)",
+   "page": "https://vzorkovna.biz",
+   "by": "vzorkovna.biz"
+  },
+  {
+   "src": "https://static.tildacdn.net/tild3537-6263-4862-b636-343133616332/PXL_20220806_2101072.jpg",
+   "alt": "Vzorkovna (Dog Bar)",
+   "page": "https://vzorkovna.biz",
+   "by": "vzorkovna.biz"
+  }
+ ],
+ "Nightmare Horror Bar": [
+  {
+   "src": "https://static.wixstatic.com/media/5d8400_3bf062e66901498080ffef72496c6ee9~mv2.jpg/v1/fill/w_700,h_470,al_c,q_80/a.jpg",
+   "alt": "Nightmare Horror Bar",
+   "page": "https://www.nightmare-bar.com/en/gallery",
+   "by": "nightmare-bar.com"
+  },
+  {
+   "src": "https://static.wixstatic.com/media/5d8400_46a07a7dd03f4cb382a1baef956cc845~mv2.jpg/v1/fill/w_700,h_470,al_c,q_80/a.jpg",
+   "alt": "Nightmare Horror Bar",
+   "page": "https://www.nightmare-bar.com/en/gallery",
+   "by": "nightmare-bar.com"
+  },
+  {
+   "src": "https://static.wixstatic.com/media/5d8400_b063eee0c4724cbf888531e9298b4509~mv2.jpg/v1/fill/w_700,h_470,al_c,q_80/a.jpg",
+   "alt": "Nightmare Horror Bar",
+   "page": "https://www.nightmare-bar.com/en/gallery",
+   "by": "nightmare-bar.com"
+  }
+ ],
+ "The Alchemist Bar": [
+  {
+   "src": "https://www.thealchemistbar.cz/photos/2018-10-28/eb04dd539ee53a65eb7eacdd22ce544e.large.jpg",
+   "alt": "The Alchemist Bar",
+   "page": "https://www.thealchemistbar.cz/en",
+   "by": "thealchemistbar.cz"
+  },
+  {
+   "src": "https://www.thealchemistbar.cz/photos/2021-11-06/e69234f9ffd7c1a0109fec2ef80f0409.thumb.jpg",
+   "alt": "The Alchemist Bar",
+   "page": "https://www.thealchemistbar.cz/en",
+   "by": "thealchemistbar.cz"
+  },
+  {
+   "src": "https://www.thealchemistbar.cz/photos/2017-07-01/e7eac6a42140fed8054be59709c687c5.large.jpg",
+   "alt": "The Alchemist Bar",
+   "page": "https://www.thealchemistbar.cz/en",
+   "by": "thealchemistbar.cz"
+  }
+ ],
+ "Cross Club": [
+  {
+   "src": "https://www.crossclub.cz/data/resized/files/galerie/dolni-stage/400x267-d555-mg-9909.jpg",
+   "alt": "Cross Club",
+   "page": "https://www.crossclub.cz/en/",
+   "by": "crossclub.cz"
+  },
+  {
+   "src": "https://www.crossclub.cz/data/resized/files/galerie/interier/400x267-5b93-7.jpg",
+   "alt": "Cross Club",
+   "page": "https://www.crossclub.cz/en/",
+   "by": "crossclub.cz"
+  },
+  {
+   "src": "https://www.crossclub.cz/data/resized/files/galerie/dolni-stage/400x218-8bdb-bar2.jpg",
+   "alt": "Cross Club",
+   "page": "https://www.crossclub.cz/en/",
+   "by": "crossclub.cz"
+  }
+ ],
+ "Fuchs2": [
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_QM_q/KT6D8j.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Fuchs2",
+   "page": "https://www.firmy.cz/detail/13225557-klub-fuchs-2-praha-holesovice.html",
+   "by": "firmy.cz"
+  },
+  {
+   "src": "https://static.wixstatic.com/media/39a8c2_773b5d8657ee4083ba1c6e8af8b4a143~mv2.jpg/v1/fill/w_700,h_470,al_c,q_80/a.jpg",
+   "alt": "Fuchs2",
+   "page": "https://www.fuchs2.cz/",
+   "by": "fuchs2.cz"
+  }
+ ],
+ "Epic": [
+  {
+   "src": "https://www.epicprague.com/data/slider/header-001-87ycrdqvzd.jpg",
+   "alt": "Epic",
+   "page": "https://www.epicprague.com/en/",
+   "by": "epicprague.com"
+  },
+  {
+   "src": "https://www.epicprague.com/upload/temp/pages/mat0080-z5iai0k1c6-crop-1000-600.jpg",
+   "alt": "Epic",
+   "page": "https://www.epicprague.com/en/",
+   "by": "epicprague.com"
+  },
+  {
+   "src": "https://www.epicprague.com/upload/temp/pages/mat0116-grgbw2bh7r-crop-1000-600.jpg",
+   "alt": "Epic",
+   "page": "https://www.epicprague.com/en/",
+   "by": "epicprague.com"
+  }
+ ],
+ "Lucerna Music Bar": [
+  {
+   "src": "https://musicbar.cz/wp-content/themes/musicbarcz/photo/about.jpg",
+   "alt": "Lucerna Music Bar",
+   "page": "https://musicbar.cz/en/klub/",
+   "by": "musicbar.cz"
+  },
+  {
+   "src": "https://musicbar.cz/wp-content/themes/musicbarcz/photo/h3.jpg",
+   "alt": "Lucerna Music Bar",
+   "page": "https://musicbar.cz/en/klub/",
+   "by": "musicbar.cz"
+  },
+  {
+   "src": "https://musicbar.cz/wp-content/themes/musicbarcz/photo/h4.jpg",
+   "alt": "Lucerna Music Bar",
+   "page": "https://musicbar.cz/en/klub/",
+   "by": "musicbar.cz"
+  }
+ ],
+ "Jazz Dock": [
+  {
+   "src": "https://www.jazzdock.cz/media/cache/event300w/uploads/images/gallery/img-1221-6aec6b502ebae155504866.jpg",
+   "alt": "Jazz Dock",
+   "page": "https://www.jazzdock.cz/foto/en",
+   "by": "jazzdock.cz"
+  },
+  {
+   "src": "https://www.jazzdock.cz/uploads/images/gallery/img-5002-69bbeae4885b9851038239.jpg",
+   "alt": "Jazz Dock",
+   "page": "https://www.jazzdock.cz/foto/en",
+   "by": "jazzdock.cz"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_H_H/p0Ih8e.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Jazz Dock",
+   "page": "https://www.firmy.cz/detail/2385231-jazz-dock-praha-smichov.html",
+   "by": "firmy.cz"
+  }
+ ],
+ "Roxy": [
+  {
+   "src": "https://www.roxy.cz/upload/pages/756e67e7801ec5bc55fbb72795f96da3.jpg",
+   "alt": "Roxy",
+   "page": "https://www.roxy.cz/en/club/",
+   "by": "roxy.cz"
+  },
+  {
+   "src": "https://www.roxy.cz/upload/pages/6322c56a172e62929d87e2c03bd6d93f.jpg",
+   "alt": "Roxy",
+   "page": "https://www.roxy.cz/en/club/",
+   "by": "roxy.cz"
+  },
+  {
+   "src": "https://www.roxy.cz/upload/pages/roxyvisuals03-KetRtqR7lS.jpg",
+   "alt": "Roxy",
+   "page": "https://www.roxy.cz/en/club/",
+   "by": "roxy.cz"
+  }
+ ],
+ "Joystick Arcade Bar": [
+  {
+   "src": "https://www.joystickbar.cz/_astro/flippery.CVMy_QBo_Z2vcyIp.webp",
+   "alt": "Joystick Arcade Bar",
+   "page": "https://www.joystickbar.cz/",
+   "by": "joystickbar.cz"
+  },
+  {
+   "src": "https://www.joystickbar.cz/_astro/automaty.oksQYcpR_1ipF0M.webp",
+   "alt": "Joystick Arcade Bar",
+   "page": "https://www.joystickbar.cz/",
+   "by": "joystickbar.cz"
+  },
+  {
+   "src": "https://www.joystickbar.cz/_astro/pipa-tetris.JGer8V9w_1DKDOk.webp",
+   "alt": "Joystick Arcade Bar",
+   "page": "https://www.joystickbar.cz/",
+   "by": "joystickbar.cz"
+  }
+ ],
+ "Na skleničku": [
+  {
+   "src": "https://www.nasklenicku.com/assets/naskl4-CgP0-tV-.jpg",
+   "alt": "Na skleničku",
+   "page": "https://www.nasklenicku.com/",
+   "by": "nasklenicku.com"
+  },
+  {
+   "src": "https://www.nasklenicku.com/assets/Naskl3-DEds5t9m.jpg",
+   "alt": "Na skleničku",
+   "page": "https://www.nasklenicku.com/",
+   "by": "nasklenicku.com"
+  }
+ ],
+ "Main Post Office": [
+  {
+   "src": "https://cdn.praguecitytourism.city/2024/03/30172052/Ceska_posta_-_interier-wiki-1024x683.jpg",
+   "alt": "Main Post Office",
+   "page": "https://prague.eu/cs/objevujte/ceska-posta-hlavni-posta/",
+   "by": "prague.eu"
+  },
+  {
+   "src": "https://cdn.kudyznudy.cz/files/25/250fdb1a-b468-453d-87dc-abb959018135.webp?v=20240917175830",
+   "alt": "Main Post Office",
+   "page": "https://www.kudyznudy.cz/ceska-nej/architektonicke/posta-praha",
+   "by": "kudyznudy.cz"
+  },
+  {
+   "src": "https://cdn.kudyznudy.cz/files/e7/e7b874c6-8bcf-4f73-ae62-3788d86fc318.webp?v=20240917175830",
+   "alt": "Main Post Office",
+   "page": "https://www.kudyznudy.cz/ceska-nej/architektonicke/posta-praha",
+   "by": "kudyznudy.cz"
+  }
+ ],
+ "Kantýna": [
+  {
+   "src": "https://data.eu.cntmbr.com/ambiente/ambiente-prod/497ee169-accf-4040-9fb0-b8680ac908a2.jpeg",
+   "alt": "Kantýna",
+   "page": "https://www.kantyna.ambi.cz/",
+   "by": "kantyna.ambi.cz"
+  },
+  {
+   "src": "https://data.eu.cntmbr.com/ambiente/ambiente-prod/522e01cd-a7b8-4f5a-affa-ad9b5c3333f7.jpeg",
+   "alt": "Kantýna",
+   "page": "https://www.kantyna.ambi.cz/",
+   "by": "kantyna.ambi.cz"
+  }
+ ],
+ "Špejle": [
+  {
+   "src": "https://pct-wp-prod.storage.googleapis.com/2024/12/14142948/spejle1-3.jpg",
+   "alt": "Špejle",
+   "page": "https://prague.eu/en/objevujte/spejle-jindrisska/",
+   "by": "prague.eu"
+  },
+  {
+   "src": "https://cdn.praguecitytourism.city/2024/12/14142938/spejle1-fb2-819x1024.jpg",
+   "alt": "Špejle",
+   "page": "https://prague.eu/en/objevujte/spejle-jindrisska/",
+   "by": "prague.eu"
+  }
+ ],
+ "Wokin": [
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_QN_z/aZgP8B.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Wokin",
+   "page": "https://www.firmy.cz/detail/13267698-wokin-praha-nove-mesto.html",
+   "by": "firmy.cz"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_oa_A/nO7kYQIzllEEv2CaHDhEcqA/2a6e.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Wokin",
+   "page": "https://www.firmy.cz/detail/13267698-wokin-praha-nove-mesto.html",
+   "by": "firmy.cz"
+  }
+ ],
+ "Vietfood": [
+  {
+   "src": "https://www.vietfood.cz/images/VF02.jpg",
+   "alt": "Vietfood",
+   "page": "https://www.vietfood.cz",
+   "by": "vietfood.cz"
+  },
+  {
+   "src": "https://www.vietfood.cz/images/VF04.jpg",
+   "alt": "Vietfood",
+   "page": "https://www.vietfood.cz",
+   "by": "vietfood.cz"
+  },
+  {
+   "src": "https://www.vietfood.cz/images/VF01.jpg",
+   "alt": "Vietfood",
+   "page": "https://www.vietfood.cz",
+   "by": "vietfood.cz"
+  }
+ ],
+ "Banh-mi-ba": [
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_m3_A/nb4N2OmYQBTB8IVEBfQUIt/d2cd.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Banh-mi-ba",
+   "page": "https://www.firmy.cz/detail/13084024-banh-mi-ba-praha-nove-mesto.html",
+   "by": "firmy.cz"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_QP_q/owmDZm.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Banh-mi-ba",
+   "page": "https://www.firmy.cz/detail/13084024-banh-mi-ba-praha-nove-mesto.html",
+   "by": "firmy.cz"
+  }
+ ],
+ "Křeček butcher and deli (KK)": [
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_oc_A/nPvSisOTaMpzErCsqEAJdLR/0a49.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Křeček butcher and deli (KK)",
+   "page": "https://www.firmy.cz/detail/13849967-maso-uzeniny-milos-krecek-kk-praha-nove-mesto.html",
+   "by": "firmy.cz"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_oc_A/nPvSisOTaMEDEzpCrzEAJfDI/b009.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Křeček butcher and deli (KK)",
+   "page": "https://www.firmy.cz/detail/13849967-maso-uzeniny-milos-krecek-kk-praha-nove-mesto.html",
+   "by": "firmy.cz"
+  }
+ ],
+ "Jindřišská Tower": [
+  {
+   "src": "https://cdn.praguecitytourism.city/2024/03/13103110/p8201136-scaled.jpg",
+   "alt": "Jindřišská Tower",
+   "page": "https://prague.eu/en/objevujte/jindrisska-tower-jindrisska-vez/",
+   "by": "prague.eu"
+  },
+  {
+   "src": "https://www.jindrisskavez.cz/images/restaurant_zvonice.png",
+   "alt": "Jindřišská Tower",
+   "page": "https://www.jindrisskavez.cz/cs",
+   "by": "jindrisskavez.cz"
+  }
+ ],
+ "Edison Filmhub": [
+  {
+   "src": "https://edisonfilmhub.cz/TEMPLATE/IMG/FOTO/kavarna1.jpg",
+   "alt": "Edison Filmhub",
+   "page": "https://edisonfilmhub.cz/en/cafe",
+   "by": "edisonfilmhub.cz"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Edison_Filmhub_Cinema%2C_Bratislava%2C_2026.jpg/960px-Edison_Filmhub_Cinema%2C_Bratislava%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Edison Filmhub",
+   "page": "https://commons.wikimedia.org/wiki/File:Edison_Filmhub_Cinema,_Bratislava,_2026.jpg",
+   "by": "Edison Filmhub",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Edison_Filmhub.jpg/960px-Edison_Filmhub.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Edison Filmhub",
+   "page": "https://commons.wikimedia.org/wiki/File:Edison_Filmhub.jpg",
+   "by": "OhanaUnited       Talk page",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "U Černého vola (Black Ox)": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Praha%2C_U_%C4%8Cern%C3%A9ho_vola%2C_lok%C3%A1l.jpg/960px-Praha%2C_U_%C4%8Cern%C3%A9ho_vola%2C_lok%C3%A1l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "U Černého vola (Black Ox)",
+   "page": "https://commons.wikimedia.org/wiki/File:Praha,_U_%C4%8Cern%C3%A9ho_vola,_lok%C3%A1l.jpg",
+   "by": "Palickap",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_%C4%8Dern%C3%A9ho_vola%2C_U_zlat%C3%A9ho_vola%2C_U_sv._Luk%C3%A1%C5%A1e_%28Hrad%C4%8Dany%29%2C_Praha_1%2C_Loret%C3%A1nsk%C3%A9_n%C3%A1m.%2C_%C3%9Avoz_1%2C_Hrad%C4%8Dany.JPG/960px-M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_%C4%8Dern%C3%A9ho_vola%2C_U_zlat%C3%A9ho_vola%2C_U_sv._Luk%C3%A1%C5%A1e_%28Hrad%C4%8Dany%29%2C_Praha_1%2C_Loret%C3%A1nsk%C3%A9_n%C3%A1m.%2C_%C3%9Avoz_1%2C_Hrad%C4%8Dany.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "U Černého vola (Black Ox)",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C4%9B%C5%A1%C5%A5ansk%C3%BD_d%C5%AFm_U_%C4%8Dern%C3%A9ho_vola,_U_zlat%C3%A9ho_vola,_U_sv._Luk%C3%A1%C5%A1e_(Hrad%C4%8Dany),_Praha_1,_Loret%C3%A1nsk%C3%A9_n%C3%A1m.,_%C3%9Avoz_1,_Hrad%C4%8Dany.JPG",
+   "by": "Michal Kmínek",
+   "license": "CC BY-SA 3.0"
+  }
+ ],
+ "U Hrocha (Hippo)": [
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_H_D/0zYBEaq.jpeg?fl=res,800,,3|webp,70",
+   "alt": "U Hrocha (Hippo)",
+   "page": "https://www.firmy.cz/detail/336158-u-hrocha-praha-mala-strana.html",
+   "by": "firmy.cz"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_gZ_m/0ThTZc.jpeg?fl=res,800,,3|webp,70",
+   "alt": "U Hrocha (Hippo)",
+   "page": "https://www.firmy.cz/detail/336158-u-hrocha-praha-mala-strana.html",
+   "by": "firmy.cz"
+  }
+ ],
+ "U Zlatého tygra (Golden Tiger)": [
+  {
+   "src": "https://cdn.praguecitytourism.city/2024/03/19094331/tyg1-768x512.jpg",
+   "alt": "U Zlatého tygra (Golden Tiger)",
+   "page": "https://prague.eu/en/objevujte/u-zlateho-tygra-beerhall/",
+   "by": "prague.eu"
+  },
+  {
+   "src": "https://pct-wp-prod.storage.googleapis.com/2024/03/19094411/tyg2-scaled.jpg",
+   "alt": "U Zlatého tygra (Golden Tiger)",
+   "page": "https://prague.eu/en/objevujte/u-zlateho-tygra-beerhall/",
+   "by": "prague.eu"
+  }
+ ],
+ "U Zlatého slona (Golden Elephant)": [
+  {
+   "src": "https://www.uzlatehoslona.cz/_astro/prostory.JF86jpjb_ZlQlXf.webp",
+   "alt": "U Zlatého slona (Golden Elephant)",
+   "page": "https://www.uzlatehoslona.cz/",
+   "by": "uzlatehoslona.cz"
+  },
+  {
+   "src": "https://www.uzlatehoslona.cz/_astro/salonek3.DgCKPniF_JlbL2.webp",
+   "alt": "U Zlatého slona (Golden Elephant)",
+   "page": "https://www.uzlatehoslona.cz/",
+   "by": "uzlatehoslona.cz"
+  }
+ ],
+ "Červený jelen (Red Stag)": [
+  {
+   "src": "https://static.wixstatic.com/media/2a7a2a_3e6ca06764134aad9cec26eaf967035d~mv2.webp/v1/fit/w_900,h_900,q_80/photo.jpg",
+   "alt": "Červený jelen (Red Stag)",
+   "page": "https://www.cervenyjelen.cz/?lang=en",
+   "by": "cervenyjelen.cz"
+  },
+  {
+   "src": "https://static.wixstatic.com/media/2a7a2a_83527def82694bc98b74a5426923e8e8~mv2.jpg/v1/fit/w_900,h_900,q_80/photo.jpg",
+   "alt": "Červený jelen (Red Stag)",
+   "page": "https://www.cervenyjelen.cz/?lang=en",
+   "by": "cervenyjelen.cz"
+  },
+  {
+   "src": "https://static.wixstatic.com/media/137460_d4fe30e76204487a9b8d59bcfa51359f~mv2.jpg/v1/fit/w_900,h_900,q_80/photo.jpg",
+   "alt": "Červený jelen (Red Stag)",
+   "page": "https://www.cervenyjelen.cz/?lang=en",
+   "by": "cervenyjelen.cz"
+  }
+ ],
+ "Dva kohouti (Two Roosters)": [
+  {
+   "src": "https://cdn.praguecitytourism.city/2024/03/13070813/329130222-570812981357027-2610769954986642849-n-1-1024x683.jpg",
+   "alt": "Dva kohouti (Two Roosters)",
+   "page": "https://prague.eu/en/objevujte/dva-kohouti-the-two-roosters/",
+   "by": "prague.eu"
+  },
+  {
+   "src": "https://pct-wp-prod.storage.googleapis.com/2025/05/30142428/71702164_2156236781344513_9211499432988639232_n.jpg",
+   "alt": "Dva kohouti (Two Roosters)",
+   "page": "https://prague.eu/en/objevujte/dva-kohouti-the-two-roosters/",
+   "by": "prague.eu"
+  }
+ ],
+ "Hala 22 at Holešovice Market": [
+  {
+   "src": "https://cdn.prod.website-files.com/6695394a179570ff2aebaf0f/6aaab1d9413be212ec369496_6a27ed6b9e700be34d53c47e_Frantisek%20Stejskal_3_nahled.webp",
+   "alt": "Hala 22 at Holešovice Market",
+   "page": "https://www.holesovickatrznice.cz/hala-22",
+   "by": "holesovickatrznice.cz"
+  },
+  {
+   "src": "https://cdn.prod.website-files.com/6695394a179570ff2aebaf0f/6aaab1ddba5ceb55df4c66d1_6a27ed84db9587059c92005f_TER00642_nahled.webp",
+   "alt": "Hala 22 at Holešovice Market",
+   "page": "https://www.holesovickatrznice.cz/hala-22",
+   "by": "holesovickatrznice.cz"
+  }
+ ],
+ "Kasárna Karlín": [
+  {
+   "src": "https://cdn.praguecitytourism.city/2024/03/28173922/kasarna-1-fb-1024x683.jpg",
+   "alt": "Kasárna Karlín",
+   "page": "https://prague.eu/cs/objevujte/kasarna-karlin/",
+   "by": "prague.eu"
+  },
+  {
+   "src": "https://pct-wp-prod.storage.googleapis.com/2024/03/13071012/348671769-1510413723098580-6137135359374833170-n.jpg",
+   "alt": "Kasárna Karlín",
+   "page": "https://prague.eu/cs/objevujte/kasarna-karlin/",
+   "by": "prague.eu"
+  }
+ ],
+ "Parlor Café": [
+  {
+   "src": "https://static.wixstatic.com/media/bc242d_6fc04dcf38d9424784994e305d303e4b~mv2.jpg/v1/fit/w_900,h_900,q_80/photo.jpg",
+   "alt": "Parlor Café",
+   "page": "https://www.parlor.cz",
+   "by": "parlor.cz"
+  },
+  {
+   "src": "https://static.wixstatic.com/media/bc242d_c72d6ed8760c4318a88e10ee111ac28a~mv2.jpg/v1/fit/w_900,h_900,q_80/photo.jpg",
+   "alt": "Parlor Café",
+   "page": "https://www.parlor.cz",
+   "by": "parlor.cz"
+  }
+ ],
+ "Hostinec U Tunelu": [
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_ob_A/kBj94XhVwDkOB27SDvgN3b/c112.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Hostinec U Tunelu",
+   "page": "https://www.firmy.cz/detail/13382425-hostinec-u-tunelu-praha-karlin.html",
+   "by": "firmy.cz"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_qH_A/kb4JgeTdkBQkMFBLrDIac4q3/8608.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Hostinec U Tunelu",
+   "page": "https://www.firmy.cz/detail/13382425-hostinec-u-tunelu-praha-karlin.html",
+   "by": "firmy.cz"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_QR_4/CvIDVe.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Hostinec U Tunelu",
+   "page": "https://www.firmy.cz/detail/13382425-hostinec-u-tunelu-praha-karlin.html",
+   "by": "firmy.cz"
+  }
+ ],
+ "Karlín walking tunnel": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Karlinsky_tunel3.JPG/960px-Karlinsky_tunel3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Karlín walking tunnel",
+   "page": "https://commons.wikimedia.org/wiki/File:Karlinsky_tunel3.JPG",
+   "by": "Petr Vilgus",
+   "license": "CC BY 3.0"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Neboj_Karlinsky_tunel_Praha.jpg/960px-Neboj_Karlinsky_tunel_Praha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Karlín walking tunnel",
+   "page": "https://commons.wikimedia.org/wiki/File:Neboj_Karlinsky_tunel_Praha.jpg",
+   "by": "Jeb",
+   "license": "CC0"
+  }
+ ],
+ "Taiko Ramen": [
+  {
+   "src": "https://designwanted.com/wp-content/uploads/2022/02/Taiko-restaurant-1-scaled.jpg",
+   "alt": "Taiko Ramen",
+   "page": "https://designwanted.com/taiko-ramen-bar-dark-interios-krystof-blazek/",
+   "by": "designwanted.com"
+  },
+  {
+   "src": "https://designwanted.com/wp-content/uploads/2022/02/Taiko-restaurant-4-scaled.jpg",
+   "alt": "Taiko Ramen",
+   "page": "https://designwanted.com/taiko-ramen-bar-dark-interios-krystof-blazek/",
+   "by": "designwanted.com"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_p9_A/kcHp2YdDtDgLT0NGDGNy0zi/557d.jpeg?fl=res,800,,3|webp,70",
+   "alt": "Taiko Ramen",
+   "page": "https://www.firmy.cz/detail/13267663-taiko-praha-zizkov.html",
+   "by": "firmy.cz"
+  }
+ ],
+ "Museum of Senses": [
+  {
+   "src": "https://museumofsenses.cz/_astro/endless_disco_room.qM199mI8_Z1VrdIC.webp",
+   "alt": "Museum of Senses",
+   "page": "https://museumofsenses.cz/en/",
+   "by": "museumofsenses.cz"
+  },
+  {
+   "src": "https://museumofsenses.cz/_astro/ames_room.Dzg4cWzM_ZpDNKl.webp",
+   "alt": "Museum of Senses",
+   "page": "https://museumofsenses.cz/en/",
+   "by": "museumofsenses.cz"
+  },
+  {
+   "src": "https://museumofsenses.cz/og-image-prague.jpg",
+   "alt": "Museum of Senses",
+   "page": "https://museumofsenses.cz/en/",
+   "by": "museumofsenses.cz"
+  }
+ ],
+ "Museum of Fantastic Illusions": [
+  {
+   "src": "https://muzeumfantastickychiluzi.cz/wp-content/uploads/2020/09/64.jpg",
+   "alt": "Museum of Fantastic Illusions",
+   "page": "https://muzeumfantastickychiluzi.cz/cs/",
+   "by": "muzeumfantastickychiluzi.cz"
+  },
+  {
+   "src": "https://muzeumfantastickychiluzi.cz/wp-content/uploads/2020/09/61.jpg",
+   "alt": "Museum of Fantastic Illusions",
+   "page": "https://muzeumfantastickychiluzi.cz/cs/",
+   "by": "muzeumfantastickychiluzi.cz"
+  },
+  {
+   "src": "https://muzeumfantastickychiluzi.cz/wp-content/uploads/2019/12/8.ames-4ku3.jpg",
+   "alt": "Museum of Fantastic Illusions",
+   "page": "https://muzeumfantastickychiluzi.cz/cs/",
+   "by": "muzeumfantastickychiluzi.cz"
+  }
+ ],
+ "Rooftop ice rink at Máj": [
+  {
+   "src": "https://zena-in.cz/media/2026/12/01/67e5260197242-Zazitkove-kluziste-LEVELS-v-Maji-2-.jpg",
+   "alt": "Rooftop ice rink at Máj",
+   "page": "https://zena-in.cz/clanek/v-praze-se-da-bruslit-pet-pater-nad-narodni-tridou-kluziste-na-strese-maje-laka-i-na-zimni-program",
+   "by": "zena-in.cz"
+  }
+ ],
+ "Icepub": [
+  {
+   "src": "https://www.icepubprague.cz/files/responsive/720/0/snimek-obrazovky-2025-06-23-v-161032.png",
+   "alt": "Icepub",
+   "page": "https://www.icepubprague.cz/",
+   "by": "icepubprague.cz"
+  },
+  {
+   "src": "https://www.icepubprague.cz/files/responsive/720/0/snimek-obrazovky-2025-06-23-v-161130.png",
+   "alt": "Icepub",
+   "page": "https://www.icepubprague.cz/",
+   "by": "icepubprague.cz"
+  },
+  {
+   "src": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:399/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/08/03150025/icepub-f-0004-dsc-9112.jpg",
+   "alt": "Icepub",
+   "page": "https://prague.eu/en/objevujte/ice-pub-prague/",
+   "by": "prague.eu"
+  }
+ ],
+ "Petřín Tower and Mirror Maze": [
+  {
+   "src": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:798/q:60/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/14160723/DSC_6996-c.jpg",
+   "alt": "Petřín Tower and Mirror Maze",
+   "page": "https://prague.eu/en/objevujte/petrin-tower-petrinska-rozhledna/",
+   "by": "prague.eu"
+  },
+  {
+   "src": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:798/q:60/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/15094510/05-c-scaled.jpg",
+   "alt": "Petřín Tower and Mirror Maze",
+   "page": "https://prague.eu/en/objevujte/mirror-maze-zrcadlove-bludiste-na-petrine/",
+   "by": "prague.eu"
+  }
+ ],
+ "SaSaZu": [
+  {
+   "src": "https://www.sasazu-club.com/web/vip/lounge-gallery.webp",
+   "alt": "SaSaZu",
+   "page": "https://www.sasazu-club.com/",
+   "by": "sasazu-club.com"
+  },
+  {
+   "src": "https://d48-a.sdn.cz/d_48/c_img_QI_l/0iPB7.jpeg?fl=res,900,900,1|jpg,80",
+   "alt": "SaSaZu",
+   "page": "https://www.firmy.cz/?q=sasazu+praha",
+   "by": "firmy.cz"
+  }
+ ],
+ "DupleX": [
+  {
+   "src": "https://www.duplex.cz/wp-content/uploads/2026/03/davidenko_illumination-037.jpg",
+   "alt": "DupleX",
+   "page": "https://www.duplex.cz/gallery/",
+   "by": "duplex.cz"
+  },
+  {
+   "src": "https://www.duplex.cz/wp-content/uploads/2026/03/biggest-club-prague-duplex-scaled.jpg",
+   "alt": "DupleX",
+   "page": "https://www.duplex.cz/gallery/",
+   "by": "duplex.cz"
+  }
+ ],
+ "Moon Club": [
+  {
+   "src": "https://www.moonclub.cz/wp-content/uploads/2025/07/1689-moonclub-interier-lq-0061.jpg",
+   "alt": "Moon Club",
+   "page": "https://www.moonclub.cz/",
+   "by": "moonclub.cz"
+  },
+  {
+   "src": "https://www.moonclub.cz/wp-content/uploads/2025/06/moon-default-1024x576.jpg",
+   "alt": "Moon Club",
+   "page": "https://www.moonclub.cz/",
+   "by": "moonclub.cz"
+  }
+ ],
+ "New Year's Eve on Old Town Square": [
+  {
+   "src": "https://cdn.praguecitytourism.city/2024/02/02130741/prgcity-0003-edit-1.jpg",
+   "alt": "New Year's Eve on Old Town Square",
+   "page": "https://prague.eu/en/akce/new-years-eve-at-old-town-square-2/",
+   "by": "prague.eu"
+  }
+ ],
+ "LEVELS at Máj": [
+  {
+   "src": "https://uodfyxbxztocxnfdihwk.supabase.co/storage/v1/object/public/media/photos/MAJ_arcade_zari_2024-12.webp",
+   "alt": "LEVELS at Máj",
+   "page": "https://www.levelsprague.com/fotogalerie",
+   "by": "levelsprague.com"
+  },
+  {
+   "src": "https://uodfyxbxztocxnfdihwk.supabase.co/storage/v1/object/public/media/photos/aktivita-autodrom.webp",
+   "alt": "LEVELS at Máj",
+   "page": "https://www.levelsprague.com/fotogalerie",
+   "by": "levelsprague.com"
+  },
+  {
+   "src": "https://uodfyxbxztocxnfdihwk.supabase.co/storage/v1/object/public/media/photos/minigolf20.webp",
+   "alt": "LEVELS at Máj",
+   "page": "https://www.levelsprague.com/fotogalerie",
+   "by": "levelsprague.com"
+  }
+ ],
+ "Letná Park": [
+  {
+   "src": "https://cdn.praguecitytourism.city/2024/03/13095324/letenske-sady-1024x683.jpg",
+   "alt": "Letná Park",
+   "page": "https://prague.eu/en/objevujte/letna-park-letenske-sady/",
+   "by": "prague.eu"
+  }
+ ],
+ "Wenceslas Square": [
+  {
+   "src": "https://cdn.praguecitytourism.city/2024/03/13101948/amm1782-m-1024x683.jpg",
+   "alt": "Wenceslas Square",
+   "page": "https://prague.eu/en/objevujte/wenceslas-square-vaclavske-namesti/",
    "by": "prague.eu"
   }
  ]

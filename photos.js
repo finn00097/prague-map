@@ -308,26 +308,6 @@ const PHOTOS = {
    "by": "prague.eu"
   }
  ],
- "Kuchyň": [
-  {
-   "src": "https://kuchyn.ambi.cz/cf-image?url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fambiente%2Fambiente-prod%2F96e13078-f736-4e16-b84e-80a29e2b8dba.jpeg&width=640&quality=75&format=auto",
-   "alt": "Kuchyň",
-   "page": "https://kuchyn.ambi.cz/",
-   "by": "kuchyn.ambi.cz"
-  },
-  {
-   "src": "https://kuchyn.ambi.cz/cf-image?url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fambiente%2Fambiente-prod%2F8e205345-eafe-43ef-876f-2cb1f8f02517.jpeg&width=640&quality=75&format=auto",
-   "alt": "Kuchyň",
-   "page": "https://kuchyn.ambi.cz/",
-   "by": "kuchyn.ambi.cz"
-  },
-  {
-   "src": "https://kuchyn.ambi.cz/cf-image?url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fambiente%2Fambiente-prod%2F20654b8c-ebca-4fca-9f12-b6948842c27a.jpeg&width=640&quality=75&format=auto",
-   "alt": "Kuchyň",
-   "page": "https://kuchyn.ambi.cz/",
-   "by": "kuchyn.ambi.cz"
-  }
- ],
  "Vítkov Monument and viewpoint": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%C5%BDi%C5%BEka_nad_Prahou.jpg/500px-%C5%BDi%C5%BEka_nad_Prahou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -693,26 +673,6 @@ const PHOTOS = {
    "alt": "Mincovna",
    "page": "https://www.restauracemincovna.cz/",
    "by": "restauracemincovna.cz"
-  }
- ],
- "420 Restaurant": [
-  {
-   "src": "https://www.420restaurant.cz/img/og-420.jpg",
-   "alt": "420 Restaurant",
-   "page": "https://www.420restaurant.cz/en/",
-   "by": "420restaurant.cz"
-  },
-  {
-   "src": "https://pct-wp-prod.storage.googleapis.com/2024/10/16095430/chefs.jpg",
-   "alt": "420 Restaurant",
-   "page": "https://prague.eu/en/objevujte/420/",
-   "by": "prague.eu"
-  },
-  {
-   "src": "https://pct-wp-prod.storage.googleapis.com/2024/10/16093843/obchod1-1-1024x683.jpg",
-   "alt": "420 Restaurant",
-   "page": "https://prague.eu/en/objevujte/420/",
-   "by": "prague.eu"
   }
  ],
  "Las Adelitas": [
@@ -1301,29 +1261,6 @@ const PHOTOS = {
    "license": "CC BY-SA 2.0"
   }
  ],
- "Fairmont Golden Prague": [
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Fairmont_Golden_Prague_2025_01.jpg/500px-Fairmont_Golden_Prague_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Fairmont Golden Prague",
-   "page": "https://commons.wikimedia.org/wiki/File:Fairmont_Golden_Prague_2025_01.jpg",
-   "by": "Helena Melezínková",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Fairmont_Golden_Prague_2025_09.jpg/500px-Fairmont_Golden_Prague_2025_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Fairmont Golden Prague",
-   "page": "https://commons.wikimedia.org/wiki/File:Fairmont_Golden_Prague_2025_09.jpg",
-   "by": "Helena Melezínková",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Hotel_Fairmont.jpg/500px-Hotel_Fairmont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "alt": "Fairmont Golden Prague",
-   "page": "https://commons.wikimedia.org/wiki/File:Hotel_Fairmont.jpg",
-   "by": "ГП",
-   "license": "CC BY-SA 4.0"
-  }
- ],
  "Cannabis souvenir shops": [
   {
    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/13-10-05-praha-50mm-RalfR-18.jpg/500px-13-10-05-praha-50mm-RalfR-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1851,26 +1788,6 @@ const PHOTOS = {
    "by": "cyberarcade.cz"
   }
  ],
- "Výtopna Railway Restaurant": [
-  {
-   "src": "https://www.vytopna.cz/files/2023/06/th_vytopna-c-jirihlousekphoto-2905_880_660_fill.jpg",
-   "alt": "Výtopna Railway Restaurant",
-   "page": "https://www.vytopna.cz/cs/pobocky/praha-vaclavak/o-pobocce",
-   "by": "vytopna.cz"
-  },
-  {
-   "src": "https://www.vytopna.cz/files/2023/06/th_vytopna-c-jirihlousekphoto-3004_880_660_fill.jpg",
-   "alt": "Výtopna Railway Restaurant",
-   "page": "https://www.vytopna.cz/cs/pobocky/praha-vaclavak/o-pobocce",
-   "by": "vytopna.cz"
-  },
-  {
-   "src": "https://www.vytopna.cz/files/2024/11/th_jrk3346_880_440_fill.jpg",
-   "alt": "Výtopna Railway Restaurant",
-   "page": "https://www.vytopna.cz/cs/pobocky/praha-vaclavak/o-pobocce",
-   "by": "vytopna.cz"
-  }
- ],
  "Vzorkovna (Dog Bar)": [
   {
    "src": "https://static.tildacdn.net/tild3962-3662-4265-a138-633163336434/PXL_20220807_2134459.jpg",
@@ -1911,26 +1828,6 @@ const PHOTOS = {
    "by": "nightmare-bar.com"
   }
  ],
- "The Alchemist Bar": [
-  {
-   "src": "https://www.thealchemistbar.cz/photos/2018-10-28/eb04dd539ee53a65eb7eacdd22ce544e.large.jpg",
-   "alt": "The Alchemist Bar",
-   "page": "https://www.thealchemistbar.cz/en",
-   "by": "thealchemistbar.cz"
-  },
-  {
-   "src": "https://www.thealchemistbar.cz/photos/2021-11-06/e69234f9ffd7c1a0109fec2ef80f0409.thumb.jpg",
-   "alt": "The Alchemist Bar",
-   "page": "https://www.thealchemistbar.cz/en",
-   "by": "thealchemistbar.cz"
-  },
-  {
-   "src": "https://www.thealchemistbar.cz/photos/2017-07-01/e7eac6a42140fed8054be59709c687c5.large.jpg",
-   "alt": "The Alchemist Bar",
-   "page": "https://www.thealchemistbar.cz/en",
-   "by": "thealchemistbar.cz"
-  }
- ],
  "Cross Club": [
   {
    "src": "https://www.crossclub.cz/data/resized/files/galerie/dolni-stage/400x267-d555-mg-9909.jpg",
@@ -1963,26 +1860,6 @@ const PHOTOS = {
    "alt": "Fuchs2",
    "page": "https://www.fuchs2.cz/",
    "by": "fuchs2.cz"
-  }
- ],
- "Epic": [
-  {
-   "src": "https://www.epicprague.com/data/slider/header-001-87ycrdqvzd.jpg",
-   "alt": "Epic",
-   "page": "https://www.epicprague.com/en/",
-   "by": "epicprague.com"
-  },
-  {
-   "src": "https://www.epicprague.com/upload/temp/pages/mat0080-z5iai0k1c6-crop-1000-600.jpg",
-   "alt": "Epic",
-   "page": "https://www.epicprague.com/en/",
-   "by": "epicprague.com"
-  },
-  {
-   "src": "https://www.epicprague.com/upload/temp/pages/mat0116-grgbw2bh7r-crop-1000-600.jpg",
-   "alt": "Epic",
-   "page": "https://www.epicprague.com/en/",
-   "by": "epicprague.com"
   }
  ],
  "Lucerna Music Bar": [
@@ -2283,26 +2160,6 @@ const PHOTOS = {
    "by": "uzlatehoslona.cz"
   }
  ],
- "Červený jelen (Red Stag)": [
-  {
-   "src": "https://static.wixstatic.com/media/2a7a2a_3e6ca06764134aad9cec26eaf967035d~mv2.webp/v1/fit/w_900,h_900,q_80/photo.jpg",
-   "alt": "Červený jelen (Red Stag)",
-   "page": "https://www.cervenyjelen.cz/?lang=en",
-   "by": "cervenyjelen.cz"
-  },
-  {
-   "src": "https://static.wixstatic.com/media/2a7a2a_83527def82694bc98b74a5426923e8e8~mv2.jpg/v1/fit/w_900,h_900,q_80/photo.jpg",
-   "alt": "Červený jelen (Red Stag)",
-   "page": "https://www.cervenyjelen.cz/?lang=en",
-   "by": "cervenyjelen.cz"
-  },
-  {
-   "src": "https://static.wixstatic.com/media/137460_d4fe30e76204487a9b8d59bcfa51359f~mv2.jpg/v1/fit/w_900,h_900,q_80/photo.jpg",
-   "alt": "Červený jelen (Red Stag)",
-   "page": "https://www.cervenyjelen.cz/?lang=en",
-   "by": "cervenyjelen.cz"
-  }
- ],
  "Dva kohouti (Two Roosters)": [
   {
    "src": "https://cdn.praguecitytourism.city/2024/03/13070813/329130222-570812981357027-2610769954986642849-n-1-1024x683.jpg",
@@ -2463,26 +2320,6 @@ const PHOTOS = {
    "by": "zena-in.cz"
   }
  ],
- "Icepub": [
-  {
-   "src": "https://www.icepubprague.cz/files/responsive/720/0/snimek-obrazovky-2025-06-23-v-161032.png",
-   "alt": "Icepub",
-   "page": "https://www.icepubprague.cz/",
-   "by": "icepubprague.cz"
-  },
-  {
-   "src": "https://www.icepubprague.cz/files/responsive/720/0/snimek-obrazovky-2025-06-23-v-161130.png",
-   "alt": "Icepub",
-   "page": "https://www.icepubprague.cz/",
-   "by": "icepubprague.cz"
-  },
-  {
-   "src": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:399/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/08/03150025/icepub-f-0004-dsc-9112.jpg",
-   "alt": "Icepub",
-   "page": "https://prague.eu/en/objevujte/ice-pub-prague/",
-   "by": "prague.eu"
-  }
- ],
  "Petřín Tower and Mirror Maze": [
   {
    "src": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:798/q:60/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/14160723/DSC_6996-c.jpg",
@@ -2495,48 +2332,6 @@ const PHOTOS = {
    "alt": "Petřín Tower and Mirror Maze",
    "page": "https://prague.eu/en/objevujte/mirror-maze-zrcadlove-bludiste-na-petrine/",
    "by": "prague.eu"
-  }
- ],
- "SaSaZu": [
-  {
-   "src": "https://www.sasazu-club.com/web/vip/lounge-gallery.webp",
-   "alt": "SaSaZu",
-   "page": "https://www.sasazu-club.com/",
-   "by": "sasazu-club.com"
-  },
-  {
-   "src": "https://d48-a.sdn.cz/d_48/c_img_QI_l/0iPB7.jpeg?fl=res,900,900,1|jpg,80",
-   "alt": "SaSaZu",
-   "page": "https://www.firmy.cz/?q=sasazu+praha",
-   "by": "firmy.cz"
-  }
- ],
- "DupleX": [
-  {
-   "src": "https://www.duplex.cz/wp-content/uploads/2026/03/davidenko_illumination-037.jpg",
-   "alt": "DupleX",
-   "page": "https://www.duplex.cz/gallery/",
-   "by": "duplex.cz"
-  },
-  {
-   "src": "https://www.duplex.cz/wp-content/uploads/2026/03/biggest-club-prague-duplex-scaled.jpg",
-   "alt": "DupleX",
-   "page": "https://www.duplex.cz/gallery/",
-   "by": "duplex.cz"
-  }
- ],
- "Moon Club": [
-  {
-   "src": "https://www.moonclub.cz/wp-content/uploads/2025/07/1689-moonclub-interier-lq-0061.jpg",
-   "alt": "Moon Club",
-   "page": "https://www.moonclub.cz/",
-   "by": "moonclub.cz"
-  },
-  {
-   "src": "https://www.moonclub.cz/wp-content/uploads/2025/06/moon-default-1024x576.jpg",
-   "alt": "Moon Club",
-   "page": "https://www.moonclub.cz/",
-   "by": "moonclub.cz"
   }
  ],
  "New Year's Eve on Old Town Square": [

@@ -63,6 +63,7 @@
   .trip { background: #fff3cd; padding: 7px 10px; border-radius: 6px; }
   p.nye { background: #e9e4fb; padding: 7px 10px; border-radius: 6px; }
   .when { display: inline-block; margin-left: 6px; padding: 1px 9px; border-radius: 10px; font-size: 12px; font-weight: 600; background: #e4efe6; color: #1d5a2a; }
+  .when.nice { background: #1d7a3a; color: #fff; }
   .when.season { background: #fff3cd; color: #6b4e00; }
   .when.once { background: #4b2a9b; color: #fff; }
   .badge.once { background: #4b2a9b; color: #fff; }
@@ -286,14 +287,14 @@ if (!window.L) {
     update();
   };
 
-  // How long a place is there for: one night, part of the year, or (the default) all year.
+  // How long a place is there for: one night or part of the year. Places open all year get no label.
   const when = p => p.only ? `<span class="when once">${esc(p.only)}</span>`
-    : p.season ? `<span class="when season">${esc(p.season)}</span>` : '<span class="when">All year</span>';
+    : p.season ? `<span class="when season">${esc(p.season)}</span>` : "";
 
   const card = p => {
     const v = VIDEOS[p.video]; // none for places you picked yourselves: those have a website instead
     const time = `${Math.floor(p.t / 60)}:${String(p.t % 60).padStart(2, "0")}`;
-    return `${slides(p)}<div class="verdict ${p.type}">${v ? LABEL[p.type] : p.unique ? "Unique" : "My pick"}${when(p)}</div>
+    return `${slides(p)}<div class="verdict ${p.type}">${v ? LABEL[p.type] : p.unique ? "Unique" : "My pick"}${p.nice ? '<span class="when nice">Nice Price!</span>' : ""}${when(p)}</div>
       <h2>${esc(p.name)}</h2>
       <div class="meta">${esc(p.category)}${p.price ? ` · <strong>${PRICE[p.price]}</strong>${p.guess ? " (our estimate)" : ""}` : ""} · ${esc(p.area)}${p.approx ? " · approximate spot" : ""}</div>
       <p>${esc(p.why)}</p>

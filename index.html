@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Prague: good places and tourist traps</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<style>
+  :root { --good: #1f7a4d; --trap: #c4321f; --ink: #1f2421; --muted: #5c645f; --love: #b0125b; --route: #1a5fb4; }
+  html, body { height: 100%; margin: 0; }
+  body { display: flex; flex-direction: column; }
+  main { flex: 1; min-height: 0; display: flex; position: relative; }
+  #map { flex: 1; min-width: 0; }
+  body, .leaflet-container { font: 15px/1.45 system-ui, "Segoe UI", sans-serif; color: var(--ink); }
+  .pin { background: none; border: 0; }
+  .pin svg { display: block; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .4)); }
+  .pin:focus-visible { outline: 3px solid #1a5fb4; outline-offset: 2px; border-radius: 6px; }
+  .filters { position: absolute; left: 12px; bottom: calc(82px + env(safe-area-inset-bottom)); z-index: 1000; box-sizing: border-box; width: min(370px, calc(100% - 24px)); max-height: calc(100% - 100px); overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 10px; background: #fff; border-radius: 12px; box-shadow: 0 2px 14px rgb(0 0 0 / .4); }
+  .filters[hidden] { display: none; }
+  #filterBtn { position: absolute; left: 12px; bottom: calc(24px + env(safe-area-inset-bottom)); z-index: 1000; display: flex; align-items: center; gap: 8px; min-width: 50px; height: 50px; padding: 0 13px; border: 0; border-radius: 25px; background: #fff; color: var(--ink); font: 600 15px system-ui, "Segoe UI", sans-serif; box-shadow: 0 1px 7px rgb(0 0 0 / .45); cursor: pointer; }
+  #filterBtn svg { width: 24px; height: 24px; }
+  #filterBtn.on { background: var(--ink); color: #fff; }
+  #filterBtn:focus-visible { outline: 3px solid var(--route); outline-offset: 2px; }
+  .filters button { display: flex; align-items: center; gap: 6px; min-height: 42px; padding: 3px 8px; text-align: left; font: inherit; font-size: 14px; color: var(--ink); background: #fff; border: 1px solid #b9c0bb; border-radius: 8px; cursor: pointer; }
+  .filters button:hover { background: #eef1ef; }
+  .filters button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .filters button:focus-visible { outline: 3px solid #1a5fb4; outline-offset: 1px; }
+  .filters .all, .filters .favs, .filters .plan { padding-left: 12px; font-weight: 600; }
+  .filters .all { grid-column: 1 / -1; }
+  .filters svg { flex: none; width: 20px; height: 26px; }
+  .leaflet-popup-content { margin: 14px 16px; }
+  .leaflet-popup-content p { margin: 8px 0; }
+  .leaflet-popup-content h2 { font-size: 18px; line-height: 1.25; margin: 2px 14px 2px 0; }
+  .gallery { position: relative; margin: -14px -16px 12px; }
+  .track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 12px 12px 0 0; background: #dfe3e0; }
+  .track::-webkit-scrollbar { display: none; }
+  .track figure { flex: 0 0 100%; margin: 0; height: 180px; position: relative; scroll-snap-align: start; scroll-snap-stop: always; }
+  .track img { width: 100%; height: 100%; object-fit: cover; border: 0; display: block; }
+  .track figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 3px 10px; background: rgb(0 0 0 / .62); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .leaflet-container .track figcaption a { color: #fff; }
+  .leaflet-popup-content .nophoto { margin: 0; padding: 70px 20px 0; text-align: center; }
+  .gallery button { position: absolute; top: 70px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: rgb(255 255 255 / .92); color: var(--ink); font-size: 26px; line-height: 1; padding: 0 0 4px; cursor: pointer; }
+  .gallery button[hidden] { display: none; }
+  .prev { left: 8px; } .next { right: 8px; }
+  .count { position: absolute; top: 8px; left: 8px; background: rgb(0 0 0 / .62); color: #fff; border-radius: 10px; padding: 1px 8px; font-size: 12px; }
+  .leaflet-container a.leaflet-popup-close-button { top: 6px; right: 6px; width: 30px; height: 30px; line-height: 28px; border-radius: 50%; background: rgb(255 255 255 / .92); color: var(--ink); z-index: 2; }
+  .verdict { font-weight: 700; }
+  .good { color: var(--good); }
+  .trap { color: var(--trap); }
+  .meta { color: var(--muted); font-size: 13px; }
+  .trip { background: #fff3cd; padding: 7px 10px; border-radius: 6px; }
+  .links { display: flex; gap: 8px; }
+  .leaflet-container .links a { flex: 1; text-align: center; padding: 10px 6px; border-radius: 6px; border: 1px solid #b9c0bb; color: var(--ink); text-decoration: none; font-weight: 600; }
+  .leaflet-container .links a:hover { background: #eef1ef; }
+  #error { display: none; padding: 24px; }
+  .fav { width: 100%; padding: 10px 6px; font: inherit; font-weight: 600; color: var(--love); background: #fff; border: 1px solid var(--love); border-radius: 6px; cursor: pointer; }
+  .fav[aria-pressed="true"] { background: var(--love); color: #fff; }
+  .home-pin { background: var(--ink); border: 3px solid #fff; border-radius: 12px; box-shadow: 0 1px 6px rgb(0 0 0 / .55); }
+  .home-pin svg { display: block; width: 100%; height: 100%; }
+  .locate { width: 44px; height: 44px; padding: 0; display: grid; place-items: center; background: #fff; color: var(--ink); border: 0; border-radius: 4px; cursor: pointer; }
+  .locate svg { width: 24px; height: 24px; }
+  .locate[aria-pressed="true"] { background: var(--route); color: #fff; }
+  .locate:focus-visible, .home-pin:focus-visible { outline: 3px solid var(--route); outline-offset: 2px; }
+  .me { background: #1a73e8; border: 3px solid #fff; border-radius: 50%; box-shadow: 0 0 6px rgb(0 0 0 / .5); }
+  #note { position: absolute; left: 12px; right: 66px; bottom: calc(82px + env(safe-area-inset-bottom)); z-index: 1000; max-width: 380px; padding: 10px 14px; border-radius: 8px; background: var(--ink); color: #fff; font-size: 14px; }
+  #note[hidden] { display: none; }
+  .badge { position: absolute; top: -7px; right: -9px; min-width: 18px; height: 18px; border-radius: 10px; border: 2px solid #fff; background: var(--love); color: #fff; font: 700 11px/18px system-ui, sans-serif; text-align: center; }
+  .badge.stop { top: -11px; right: -12px; min-width: 22px; height: 22px; line-height: 22px; font-size: 13px; background: var(--ink); }
+  #plan { width: 350px; box-sizing: border-box; overflow-y: auto; padding: 14px 16px 24px; border-left: 1px solid #cfd5d1; background: #fff; }
+  #plan[hidden] { display: none; }
+  #plan h2 { font-size: 20px; margin: 0; } #plan h3 { font-size: 16px; margin: 0; }
+  #plan p { margin: 8px 0; }
+  #plan .row { display: flex; align-items: center; gap: 8px; margin: 10px 0; } #plan .row > :first-child { flex: 1; }
+  #plan button, #plan select, #plan a.go { min-height: 40px; min-width: 40px; box-sizing: border-box; font: inherit; font-size: 14px; color: var(--ink); background: #fff; border: 1px solid #b9c0bb; border-radius: 6px; cursor: pointer; }
+  #plan button:disabled { opacity: .35; cursor: default; }
+  #plan a.go { display: inline-block; padding: 9px 12px; margin: 4px 6px 0 0; text-decoration: none; font-weight: 600; }
+  #plan .show { padding: 0 12px; } #plan .show[aria-pressed="true"] { background: var(--route); border-color: var(--route); color: #fff; }
+  #plan section { border-top: 1px solid #cfd5d1; padding: 4px 0 14px; }
+  #plan ol { list-style: none; margin: 0; padding: 0; }
+  #plan .leg { color: var(--muted); font-size: 13px; padding: 4px 0 4px 34px; }
+  #plan .name { display: flex; gap: 10px; align-items: center; width: 100%; padding: 4px 0; border: 0; text-align: left; font-weight: 600; }
+  #plan .num { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 13px; line-height: 24px; text-align: center; }
+  #plan .tools { display: flex; gap: 6px; padding-left: 34px; } #plan .tools select { flex: 1; min-width: 0; padding: 0 6px; }
+  #plan .trip { font-size: 13px; margin: 0 0 6px 34px; }
+  #plan button:focus-visible, #plan select:focus-visible, .fav:focus-visible { outline: 3px solid var(--route); outline-offset: 1px; }
+  @media (max-width: 699px) { #plan { position: absolute; inset: 0; width: auto; border: 0; z-index: 1001; } }
+</style>
+</head>
+<body>
+<p id="error">The map couldn't load. Check your internet connection and reload the page.</p>
+<main>
+  <div id="map"></div>
+  <div class="filters" id="filters" role="group" aria-label="Show on the map" hidden></div>
+  <button id="filterBtn" type="button" aria-expanded="false" aria-controls="filters">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" aria-hidden="true"><path d="M3.500 4.500h17l-6.700 8v7l-3.600-2.200v-4.800z"/></svg><span></span></button>
+  <p id="note" role="status" hidden></p>
+  <aside id="plan" aria-label="Day plan" hidden></aside>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+  integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="places.js"></script>
+<script src="photos.js"></script>
+<script src="home.js"></script>
+<script>
+if (!window.L) {
+  document.getElementById("error").style.display = "block";
+} else {
+  const LABEL = { good: "Recommended", trap: "Tourist trap" };
+  // One colour + symbol per kind of place. "categories" are the category names used in places.js.
+  // Symbols are drawn on a 16x16 grid; "ink" is the symbol colour.
+  const KINDS = {
+    food:  { label: "Restaurants", color: "#e06c00", ink: "#fff", categories: ["Food", "Beer & food"],
+      icon: '<path d="M3 2v3.200a2 2 0 0 0 4 0V2M5 2v12M11.500 14V2C9.600 3 9 5.500 9 8.500h2.500"/>' },
+    beer:  { label: "Pubs & bars", color: "#f5c211", ink: "#3a2a00", categories: ["Beer", "Bar"],
+      icon: '<path d="M3 5.500h7V14H3zM10 7.500h2.800V12H10M5.400 8v3.500M7.700 8v3.500M3 5.500C1.800 3.500 4 2 5.200 3 6 1.500 8.400 1.700 8.700 3c1.800-.4 2.300 1.500 1.300 2.500"/>' },
+    cafe:  { label: "Cafés & sweets", color: "#7b4a2b", ink: "#fff", categories: ["Café", "Bakery", "Dessert"],
+      icon: '<path d="M2.500 6.500h8.500v3.500a3.500 3.500 0 0 1-3.500 3.500H6A3.500 3.500 0 0 1 2.500 10zM11 7.500h1a1.700 1.700 0 0 1 0 3.400h-1.200M5.300 2v2M8.200 2v2"/>' },
+    view:  { label: "Viewpoints", color: "#1565c0", ink: "#fff", categories: ["View"],
+      icon: '<circle cx="4.200" cy="10.700" r="2.900"/><circle cx="11.800" cy="10.700" r="2.900"/><path d="M7.100 10h1.800M1.700 9.200 3.300 3h2.500l1.200 6.500M14.300 9.200 12.700 3h-2.500L9 9.500"/>' },
+    sight: { label: "Sights", color: "#7b3fa0", ink: "#fff", categories: ["Sight"],
+      icon: '<path d="M2 6l6-4 6 4zM4 8.500v3M8 8.500v3M12 8.500v3M2 14h12"/>' },
+    park:  { label: "Parks & outdoors", color: "#2e7d32", ink: "#fff", categories: ["Park", "Walk", "Skating", "Sauna"],
+      icon: '<path d="M8 1.500 11.800 6.500H10l3 4.500H3l3-4.500H4.200zM8 11v3.500"/>' },
+    shop:  { label: "Shops", color: "#c2307a", ink: "#fff", categories: ["Shop"],
+      icon: '<path d="M3 5.500h10l-.7 8.500H3.700zM5.500 7.500v-3a2.500 2.500 0 0 1 5 0v3"/>' },
+    art:   { label: "Galleries", color: "#4a4fc4", ink: "#fff", categories: ["Gallery"],
+      icon: '<path d="M2 3h12v10.500H2zM2.500 12l3.500-4 2.500 2.800 2-2 3 3.200"/><circle cx="10.800" cy="6" r=".9"/>' },
+    trip:  { label: "Day trips", color: "#455a64", ink: "#fff", categories: ["Day trip"],
+      icon: '<path d="M3.500 2h9v9.500h-9zM3.500 7h9M5.800 9.300v.1M10.200 9.300v.1M5 11.500 3.500 14M11 11.500l1.500 2.500"/>' },
+    money: { label: "Money exchange", color: "#00767f", ink: "#fff", categories: ["Money exchange"],
+      icon: '<circle cx="8" cy="8" r="6.200"/><path d="M10.600 5.700a3.200 3.200 0 1 0 0 4.600M4.300 7.200h4.200M4.300 8.800h4.200"/>' },
+    trap:  { label: "Tourist traps", color: "#c4161c" },
+  };
+  const kindOf = p => p.type === "trap" ? "trap"
+    : Object.keys(KINDS).find(k => KINDS[k].categories?.includes(p.category));
+
+  // Traps get a warning triangle, so they differ from the other pins by shape and not only by colour.
+  const pinSvg = kind => {
+    const k = KINDS[kind];
+    return kind === "trap"
+      ? `<svg viewBox="0 0 38 34" width="38" height="34" aria-hidden="true">
+          <path d="M19 3 35.500 31h-33z" fill="${k.color}" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M19 12.500v8.500M19 25.800v.1" stroke="#fff" stroke-width="3.400" stroke-linecap="round"/></svg>`
+      : `<svg viewBox="0 0 32 42" width="32" height="42" aria-hidden="true">
+          <path d="M16 1.500C8 1.500 1.500 8 1.500 16c0 10.500 14.500 24.500 14.500 24.500S30.500 26.500 30.500 16C30.500 8 24 1.500 16 1.500z"
+            fill="${k.color}" stroke="#fff" stroke-width="2"/>
+          <g transform="translate(7 7) scale(1.125)" fill="none" stroke="${k.ink}" stroke-width="1.500"
+            stroke-linecap="round" stroke-linejoin="round">${k.icon}</g></svg>`;
+  };
+  const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  const PRICE = ["", "€ cheap", "€€ mid-range", "€€€ pricey"];
+
+  // ---- Favourites and day plan ----
+  // Every favourite sits in exactly one day, in walking order. Saved in this browser only.
+  const byName = new Map(PLACES.filter(p => p.type === "good").map(p => [p.name, p]));
+  const KEY = "prague-plan", MAX_DAYS = 7;
+  let plan = { days: [[], [], []], manual: false }; // manual: the user moved something, so don't reshuffle on our own
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY));
+    if (Array.isArray(saved?.days) && saved.days.length >= 1 && saved.days.length <= MAX_DAYS && saved.days.every(Array.isArray)) {
+      const seen = new Set();
+      plan = { manual: !!saved.manual, days: saved.days.map(d => d.filter(n => byName.has(n) && !seen.has(n) && seen.add(n))) };
+    }
+  } catch { /* storage blocked or damaged: start empty */ }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(plan)); } catch { /* works until the page is closed */ } };
+  const dayOf = name => plan.days.findIndex(d => d.includes(name));
+  const favourites = () => plan.days.flat();
+
+  const metres = (a, b) => L.latLng(a.lat, a.lng).distanceTo([b.lat, b.lng]);
+  const length = path => path.reduce((sum, p, i) => i ? sum + metres(path[i - 1], p) : 0, 0);
+  // Short walking order: nearest neighbour from several starts, then untangle crossings (2-opt).
+  const walkOrder = places => {
+    let best = places;
+    for (const first of places.slice(0, 12)) {
+      const left = places.filter(p => p !== first), path = [first];
+      while (left.length) {
+        const here = path[path.length - 1];
+        const next = left.reduce((a, b) => metres(here, b) < metres(here, a) ? b : a);
+        path.push(left.splice(left.indexOf(next), 1)[0]);
+      }
+      for (let better = true; better;) {
+        better = false;
+        for (let i = 0; i < path.length - 1; i++) for (let j = i + 1; j < path.length; j++) {
+          const gain = (i ? metres(path[i - 1], path[i]) - metres(path[i - 1], path[j]) : 0)
+            + (j < path.length - 1 ? metres(path[j], path[j + 1]) - metres(path[i], path[j + 1]) : 0);
+          if (gain > 1) { path.splice(i, j - i + 1, ...path.slice(i, j + 1).reverse()); better = true; }
+        }
+      }
+      if (length(path) < length(best)) best = path;
+    }
+    // The same walk works in both directions: pick the one that ends nearer to the pubs.
+    const pubs = best.map((p, i) => kindOf(p) === "beer" ? i - (best.length - 1) / 2 : 0).reduce((a, b) => a + b, 0);
+    return pubs < 0 ? [...best].reverse() : best;
+  };
+  // Cut one long walk into days. Long gaps are good places to cut; very uneven days cost extra (in metres).
+  const autoPlan = () => {
+    const all = favourites().map(n => byName.get(n)), count = plan.days.length;
+    const trips = count > 1 ? all.filter(p => kindOf(p) === "trip") : [];
+    const city = walkOrder(all.filter(p => !trips.includes(p)));
+    const n = city.length, k = trips.length ? count - 1 : count;
+    const uneven = size => 100 * (size - n / k) ** 2;
+    const cost = Array.from({ length: k + 1 }, () => Array(n + 1).fill(Infinity)), cut = cost.map(() => []);
+    cost[0][0] = 0;
+    for (let d = 1; d <= k; d++) for (let end = 0; end <= n; end++) for (let start = 0; start <= end; start++) {
+      const c = cost[d - 1][start] + length(city.slice(start, end)) + uneven(end - start);
+      if (c < cost[d][end]) { cost[d][end] = c; cut[d][end] = start; }
+    }
+    const days = [];
+    for (let d = k, end = n; d > 0; end = cut[d][end], d--) days.unshift(walkOrder(city.slice(cut[d][end], end)));
+    days.sort((a, b) => !a.length - !b.length); // empty days last
+    if (trips.length) days.push(walkOrder(trips));
+    plan = { days: days.map(d => d.map(p => p.name)), manual: false };
+  };
+  const toggleFavourite = name => {
+    const day = dayOf(name);
+    if (day >= 0) plan.days[day] = plan.days[day].filter(n => n !== name);
+    else if (!plan.manual) plan.days[0].push(name);
+    else { // keep the user's own order and add the place to the day that passes closest to it
+      const near = d => Math.min(Infinity, ...d.map(n => metres(byName.get(n), byName.get(name))));
+      plan.days.reduce((a, b) => near(b) < near(a) ? b : a).push(name);
+    }
+    if (!plan.manual) autoPlan();
+    save();
+  };
+  const favLabel = name => dayOf(name) < 0 ? "♡ Add to favourites" : `♥ In your favourites · Day ${dayOf(name) + 1}`;
+
+  // Gallery: up to 3 pictures from photos.js. A place without any simply has no gallery.
+  const slides = p => {
+    const photos = (PHOTOS[p.name] || []).slice(0, 3).map(f => `<figure>
+        <img src="${esc(f.src)}" alt="${esc(f.alt || p.name)}">
+        <figcaption><a href="${esc(f.page)}" target="_blank" rel="noopener">${f.alt && f.alt !== p.name ? esc(f.alt) + "<br>" : ""}Photo: ${esc(f.by)}${f.license ? ", " + esc(f.license) : ""}</a></figcaption></figure>`);
+    if (!photos.length) return "";
+    const many = photos.length > 1;
+    return `<div class="gallery"><div class="track" tabindex="0" aria-label="Pictures of ${esc(p.name)}">${photos.join("")}</div>
+      ${many ? `<button class="prev" aria-label="Previous picture">‹</button><button class="next" aria-label="Next picture">›</button>
+      <span class="count">1 / ${photos.length}</span>` : ""}</div>`;
+  };
+
+  const startGallery = root => {
+    if (!root) return;
+    const track = root.querySelector(".track"), figs = [...track.children];
+    const count = root.querySelector(".count"), prev = root.querySelector(".prev"), next = root.querySelector(".next");
+    const at = () => Math.round(track.scrollLeft / track.clientWidth);
+    const update = () => {
+      const i = at();
+      if (count) { count.textContent = `${i + 1} / ${figs.length}`; prev.hidden = i === 0; next.hidden = i === figs.length - 1; }
+    };
+    const go = d => track.scrollTo({ left: (at() + d) * track.clientWidth, behavior: "smooth" });
+    prev?.addEventListener("click", () => go(-1));
+    next?.addEventListener("click", () => go(1));
+    track.addEventListener("scroll", update, { passive: true });
+    // A photo that can't load is replaced by a short message instead of a broken image.
+    track.querySelectorAll("img").forEach(img => img.addEventListener("error", () => {
+      img.replaceWith(Object.assign(document.createElement("p"), { className: "nophoto", textContent: "This photo couldn't load." }));
+    }));
+    L.DomEvent.disableScrollPropagation(root);
+    update();
+  };
+
+  const card = p => {
+    const v = VIDEOS[p.video];
+    const time = `${Math.floor(p.t / 60)}:${String(p.t % 60).padStart(2, "0")}`;
+    return `${slides(p)}<div class="verdict ${p.type}">${LABEL[p.type]}</div>
+      <h2>${esc(p.name)}</h2>
+      <div class="meta">${esc(p.category)}${p.price ? ` · <strong>${PRICE[p.price]}</strong>${p.guess ? " (our estimate)" : ""}` : ""} · ${esc(p.area)}${p.approx ? " · approximate spot" : ""}</div>
+      <p>${esc(p.why)}</p>
+      ${p.trip ? `<p class="trip"><strong>For your trip:</strong> ${esc(p.trip)}</p>` : ""}
+      <div class="links">
+        <a href="https://www.youtube.com/watch?v=${v.id}&t=${p.t}s" target="_blank" rel="noopener">Watch at ${time}</a>
+        ${p.type === "good" ? `<a href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}" target="_blank" rel="noopener">Directions</a>` : ""}
+      </div>
+      ${p.type === "good" ? `<p><button class="fav" aria-pressed="${dayOf(p.name) >= 0}">${favLabel(p.name)}</button></p>` : ""}
+      <p class="meta">Source: Honest Guide, “${esc(v.title)}”, ${v.date}</p>`;
+  };
+
+  const START = [50.0868, 14.4125], START_ZOOM = 15;
+  const map = L.map("map", { zoomControl: false }).setView(START, START_ZOOM);
+  L.control.zoom({ position: "bottomright" }).addTo(map);
+  // OpenStreetMap only serves pages opened from a web address, so use start-map.bat, not a double-click on this file.
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  }).addTo(map);
+
+  // Home is always on the map, whatever the filters or the day plan show.
+  if (typeof HOME !== "undefined") {
+    L.marker([HOME.lat, HOME.lng], {
+      icon: L.divIcon({ className: "home-pin", iconSize: [42, 42], iconAnchor: [21, 21], popupAnchor: [0, -20],
+        html: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500 2.800 11.500h2.700v8.500h4.700v-5.500h3.600v5.500h4.700v-8.500h2.700z" fill="#fff"/></svg>' }),
+      title: HOME.name, alt: HOME.name, zIndexOffset: 1000, riseOnHover: true,
+    }).addTo(map).bindPopup(`<h2>${esc(HOME.name)}</h2><p>${esc(HOME.address)}</p>
+      <div class="links"><a href="https://www.google.com/maps/dir/?api=1&destination=${HOME.lat},${HOME.lng}" target="_blank" rel="noopener">Directions home</a></div>`);
+  }
+
+  // "Where am I": browsers only share the position with a page on https (or on this computer itself).
+  const note = document.getElementById("note");
+  let noteTimer;
+  const say = text => { note.textContent = text; note.hidden = false; clearTimeout(noteTimer); noteTimer = setTimeout(() => { note.hidden = true; }, 7000); };
+  const locate = L.DomUtil.create("button", "locate");
+  locate.type = "button";
+  locate.title = "Show my location";
+  locate.setAttribute("aria-label", "Show my location");
+  locate.setAttribute("aria-pressed", "false");
+  locate.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.500" fill="currentColor"/><path d="M12 2.500V6M12 18v3.500M2.500 12H6M18 12h3.500"/></svg>';
+  const me = L.marker([0, 0], { icon: L.divIcon({ className: "me", iconSize: [20, 20] }), title: "You are here", alt: "You are here", interactive: false, keyboard: false, zIndexOffset: 2000 });
+  const around = L.circle([0, 0], { radius: 0, color: "#1a73e8", weight: 1, fillOpacity: .12, interactive: false });
+  let watch = null, follow = false, found = false;
+  const stopLocating = () => {
+    if (watch !== null) navigator.geolocation.clearWatch(watch);
+    watch = null; follow = found = false;
+    me.remove(); around.remove();
+    locate.setAttribute("aria-pressed", "false");
+  };
+  // First tap: show and follow me. After moving the map by hand: tap to come back. Tap while following: switch off.
+  locate.addEventListener("click", () => {
+    if (watch !== null && follow) return stopLocating();
+    if (watch !== null) { follow = true; if (found) map.setView(me.getLatLng(), Math.max(map.getZoom(), 16)); return; }
+    if (!window.isSecureContext || !navigator.geolocation) return say("Your location only works when the map is opened from a secure (https) address.");
+    follow = true;
+    locate.setAttribute("aria-pressed", "true");
+    say("Looking for your location…");
+    watch = navigator.geolocation.watchPosition(({ coords }) => {
+      const at = [coords.latitude, coords.longitude];
+      me.setLatLng(at).addTo(map);
+      around.setLatLng(at).setRadius(coords.accuracy).addTo(map);
+      if (!found) note.hidden = true;
+      if (follow) map.setView(at, found ? map.getZoom() : Math.max(map.getZoom(), 16));
+      found = true;
+    }, error => {
+      if (error.code === error.PERMISSION_DENIED) { stopLocating(); say("Location is blocked. Allow it for this page in your browser and phone settings, then tap the button again."); }
+      else if (!found) say("Can't find your location yet. It works better outside or near a window.");
+    }, { enableHighAccuracy: true, maximumAge: 5000, timeout: 20000 });
+  });
+  map.on("dragstart", () => { follow = false; });
+  const locateControl = L.control({ position: "bottomright" });
+  locateControl.onAdd = () => { const box = L.DomUtil.create("div", "leaflet-bar"); box.append(locate); L.DomEvent.disableClickPropagation(box); return box; };
+  locateControl.addTo(map);
+
+  const markers = []; // { p, kind, marker } for every pin
+  const iconFor = (kind, badge) => L.divIcon(kind === "trap"
+    ? { className: "pin", html: pinSvg(kind), iconSize: [38, 34], iconAnchor: [19, 32], popupAnchor: [0, -28] }
+    : { className: "pin", html: pinSvg(kind) + badge, iconSize: [32, 42], iconAnchor: [16, 41], popupAnchor: [0, -38] });
+  for (const p of PLACES) {
+    const kind = kindOf(p);
+    if (!kind) { console.error(`"${p.name}": category "${p.category}" has no colour in KINDS`); continue; }
+    const marker = L.marker([p.lat, p.lng], {
+      icon: iconFor(kind, ""),
+      title: p.name,
+      alt: `${p.name}, ${KINDS[kind].label}`,
+      riseOnHover: true,
+      zIndexOffset: p.type === "trap" ? 500 : 0,
+    }).bindPopup(() => {
+      const el = L.DomUtil.create("div");
+      el.innerHTML = card(p);
+      const fav = el.querySelector(".fav");
+      fav?.addEventListener("click", () => {
+        toggleFavourite(p.name);
+        fav.setAttribute("aria-pressed", dayOf(p.name) >= 0);
+        fav.textContent = favLabel(p.name);
+        refresh();
+      });
+      return el;
+    }, { maxWidth: 290, minWidth: 290 })
+      .on("popupopen", e => startGallery(e.popup.getElement().querySelector(".gallery")));
+    markers.push({ p, kind, marker, badge: "" });
+  }
+
+  // What is on the map: a day of the plan (route), or else whatever the filters allow.
+  // No kind chosen means every kind. Several kinds can be on at once, also together with favourites.
+  const chosen = new Set();
+  let onlyFavs = false, route = null;
+  const bar = document.getElementById("filters"), panel = document.getElementById("plan");
+  const filterBtn = document.getElementById("filterBtn");
+  const openList = open => { bar.hidden = !open; filterBtn.setAttribute("aria-expanded", open); };
+  filterBtn.addEventListener("click", () => openList(bar.hidden));
+  map.on("click popupopen", () => openList(false));
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !bar.hidden) { openList(false); filterBtn.focus(); } });
+  const line = L.polyline([], { color: "#1a5fb4", weight: 4, opacity: .8, dashArray: "2 8", interactive: false }).addTo(map);
+
+  const refresh = () => {
+    const stops = route === null ? null : plan.days[route];
+    for (const m of markers) {
+      const fav = dayOf(m.p.name) >= 0;
+      const badge = stops?.includes(m.p.name) ? `<span class="badge stop">${stops.indexOf(m.p.name) + 1}</span>`
+        : fav ? '<span class="badge">♥</span>' : "";
+      if (badge !== m.badge) { m.badge = badge; m.marker.setIcon(iconFor(m.kind, badge)); }
+      const show = stops ? stops.includes(m.p.name) : (!chosen.size || chosen.has(m.kind)) && (!onlyFavs || fav);
+      m.shown = show;
+      // A favourite you just removed stays until its card is closed, so a mis-tap can be undone.
+      if (show) m.marker.addTo(map);
+      else if (!m.marker.isPopupOpen() || route !== null || (chosen.size && !chosen.has(m.kind))) m.marker.remove();
+    }
+    line.setLatLngs(stops ? stops.map(n => [byName.get(n).lat, byName.get(n).lng]) : []);
+    const pressed = { all: route === null && !chosen.size && !onlyFavs, favs: route === null && onlyFavs, plan: route !== null };
+    for (const b of bar.children) b.setAttribute("aria-pressed", b.dataset.kind ? route === null && chosen.has(b.dataset.kind) : pressed[b.className]);
+    bar.querySelector(".favs").textContent = `♥ Favourites (${favourites().length})`;
+    // The button says what is chosen, so a filtered map is never mistaken for the whole one.
+    const names = [...(onlyFavs ? ["Favourites"] : []), ...[...chosen].map(k => KINDS[k].label)];
+    const now = route !== null ? `Day ${route + 1}` : names.length > 1 ? `${names.length} filters` : names[0] || "";
+    filterBtn.querySelector("span").textContent = now;
+    filterBtn.classList.toggle("on", !!now);
+    filterBtn.setAttribute("aria-label", now ? `Filter: ${now}` : "Filter");
+    drawPlan();
+  };
+  map.on("popupclose", () => setTimeout(refresh));
+
+  const phone = matchMedia("(max-width: 699px)");
+  // On a phone the open list covers the lower part of the map, so keep the places above it.
+  const fit = points => map.fitBounds(L.latLngBounds(points), { paddingTopLeft: [50, 50], paddingBottomRight: [50, phone.matches && !bar.hidden ? bar.offsetHeight + 100 : 50], maxZoom: 16 });
+  // Move the map only when most of the chosen places are out of sight, e.g. for day trips.
+  const reveal = () => {
+    const shown = markers.filter(m => m.shown).map(m => m.marker.getLatLng());
+    if (shown.length && shown.filter(at => map.getBounds().contains(at)).length < shown.length / 2) fit(shown);
+  };
+  const showDay = day => {
+    map.closePopup();
+    route = day;
+    refresh();
+    map.invalidateSize();
+    if (plan.days[day].length) fit(plan.days[day].map(n => [byName.get(n).lat, byName.get(n).lng]));
+  };
+  const openPanel = open => { panel.hidden = !open; map.invalidateSize(); };
+
+  // Streets aren't straight: add 30% to the direct distance, and walk 4.5 km an hour.
+  const walk = m => m * 1.3;
+  const minutes = m => Math.max(1, Math.round(walk(m) / 75));
+  const km = m => walk(m) < 950 ? `${Math.max(50, Math.round(walk(m) / 50) * 50)} m` : `${(walk(m) / 1000).toFixed(1)} km`;
+  const FAR = 3000;
+  // Google Maps takes at most 10 stops after the starting point, so a long day becomes several links.
+  const mapsLinks = stops => {
+    const at = p => `${p.lat},${p.lng}`, parts = [];
+    for (let i = 0; i < stops.length - 1; i += 10) parts.push(stops.slice(i, i + 11));
+    return parts.map((part, i) => {
+      const via = part.slice(1, -1).map(at).join("|");
+      const url = `https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=${at(part[0])}&destination=${at(part[part.length - 1])}${via ? "&waypoints=" + encodeURIComponent(via) : ""}`;
+      return `<a class="go" href="${esc(url)}" target="_blank" rel="noopener">Open in Google Maps${parts.length > 1 ? ` (${i + 1} of ${parts.length})` : ""}</a>`;
+    }).join("");
+  };
+  const drawPlan = () => {
+    const total = favourites().length;
+    panel.innerHTML = `<div class="row"><h2>Day plan</h2><button data-do="close" aria-label="Close the day plan">✕</button></div>
+      <div class="row"><span>Days in Prague: <strong>${plan.days.length}</strong></span>
+        <button data-do="fewer" aria-label="One day less" ${plan.days.length === 1 ? "disabled" : ""}>−</button>
+        <button data-do="more" aria-label="One day more" ${plan.days.length === MAX_DAYS ? "disabled" : ""}>+</button></div>
+      ${total ? "" : "<p>Your plan is empty. Tap a pin on the map, then “Add to favourites”. Your favourites are sorted into days here, with places near each other on the same day.</p>"}
+      ${plan.manual ? '<p><button class="show" data-do="auto">Sort all days again for me</button></p>' : ""}
+      ${plan.days.map((names, d) => {
+        const stops = names.map(n => byName.get(n));
+        const legs = stops.slice(1).map((p, i) => metres(stops[i], p)), near = legs.filter(m => m <= FAR).reduce((a, b) => a + b, 0);
+        const far = legs.some(m => m > FAR);
+        return `<section aria-label="Day ${d + 1}"><div class="row"><h3>Day ${d + 1}</h3>
+            ${stops.length ? `<button class="show" data-do="show" data-day="${d}" aria-pressed="${route === d}">Show on map</button>` : ""}</div>
+          ${!stops.length ? `<p class="meta">Nothing planned yet.</p>` : `
+          <p class="meta">${stops.length} ${stops.length === 1 ? "place" : "places"}${near ? ` · about ${km(near)}, ${minutes(near)} min on foot` : ""}${far ? " · plus public transport" : ""}</p>
+          <ol>${stops.map((p, i) => `<li>
+            ${i ? `<div class="leg">${legs[i - 1] > FAR ? `↓ about ${km(legs[i - 1])}, take public transport` : `↓ ${minutes(legs[i - 1])} min walk`}</div>` : ""}
+            <button class="name" data-do="open" data-name="${esc(p.name)}"><span class="num">${i + 1}</span>${esc(p.name)}</button>
+            ${p.trip ? `<p class="trip">${esc(p.trip)}</p>` : ""}
+            <div class="tools" data-name="${esc(p.name)}">
+              <select aria-label="Day for ${esc(p.name)}">${plan.days.map((_, x) => `<option value="${x}" ${x === d ? "selected" : ""}>Day ${x + 1}</option>`).join("")}</select>
+              <button data-do="up" aria-label="Move ${esc(p.name)} earlier" ${i ? "" : "disabled"}>↑</button>
+              <button data-do="down" aria-label="Move ${esc(p.name)} later" ${i < stops.length - 1 ? "" : "disabled"}>↓</button>
+              <button data-do="remove" aria-label="Remove ${esc(p.name)} from favourites">✕</button>
+            </div></li>`).join("")}</ol>
+          ${far ? "" : mapsLinks(stops)}`}</section>`;
+      }).join("")}
+      ${total ? '<p class="meta">Walking times are estimates. Opening hours are not checked for you, so look at the yellow notes. Saved in this browser only.</p>' : ""}`;
+  };
+  panel.addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    const act = b.dataset.do, name = b.dataset.name || b.parentElement.dataset.name;
+    if (act === "close") { openPanel(false); if (!phone.matches || !plan.days[route]?.length) route = null; refresh(); return; }
+    if (act === "show") { if (phone.matches) openPanel(false); showDay(+b.dataset.day); return; }
+    if (act === "open") {
+      const m = markers.find(x => x.p.name === name);
+      if (phone.matches) openPanel(false);
+      if (route !== dayOf(name)) showDay(dayOf(name));
+      m.marker.openPopup();
+      return;
+    }
+    if (act === "more") { plan.days.push([]); if (!plan.manual) autoPlan(); }
+    if (act === "fewer") {
+      const last = plan.days.pop();
+      plan.days[plan.days.length - 1].push(...last);
+      if (!plan.manual) autoPlan();
+    }
+    if (act === "auto") autoPlan();
+    if (act === "remove") toggleFavourite(name);
+    if (act === "up" || act === "down") {
+      const day = plan.days[dayOf(name)], i = day.indexOf(name), j = i + (act === "up" ? -1 : 1);
+      [day[i], day[j]] = [day[j], day[i]];
+      plan.manual = true;
+    }
+    save();
+    planChanged(act, name);
+  });
+  panel.addEventListener("change", e => {
+    const name = e.target.parentElement.dataset.name, from = plan.days[dayOf(name)];
+    from.splice(from.indexOf(name), 1);
+    plan.days[+e.target.value].push(name);
+    plan.manual = true;
+    save();
+    planChanged("select", name);
+  });
+  // The panel is redrawn after each change, so put the keyboard focus back where it was.
+  const planChanged = (act, name) => {
+    if (route !== null) route = Math.min(route, plan.days.length - 1);
+    refresh();
+    const tools = [...panel.querySelectorAll(".tools")].find(t => t.dataset.name === name);
+    const target = act === "select" ? tools?.querySelector("select")
+      : tools ? tools.querySelector(`[data-do="${act}"]:not(:disabled)`) || tools.querySelector("button:not(:disabled)")
+      : panel.querySelector(`[data-do="${act}"]:not(:disabled)`);
+    target?.focus();
+  };
+
+  const count = k => markers.filter(m => m.kind === k).length;
+  bar.innerHTML = `<button class="all">All (${markers.length})</button><button class="favs"></button><button class="plan">Day plan</button>` + Object.keys(KINDS).map(k =>
+    `<button data-kind="${k}">${pinSvg(k)}${KINDS[k].label} (${count(k)})</button>`).join("");
+  bar.addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    if (b.className === "plan") {
+      openList(false);
+      if (!panel.hidden) { openPanel(false); route = null; refresh(); }
+      else { openPanel(true); showDay(route ?? 0); }
+      return;
+    }
+    const kind = b.dataset.kind;
+    openPanel(false);
+    route = null;
+    if (b.className === "all") { chosen.clear(); onlyFavs = false; map.setView(START, START_ZOOM); }
+    else if (b.className === "favs") onlyFavs = !onlyFavs;
+    else if (!chosen.delete(kind)) chosen.add(kind);
+    refresh();
+    if (chosen.size || onlyFavs) reveal();
+  });
+  map.invalidateSize();
+  refresh();
+}
+</script>
+</body>
+</html>
